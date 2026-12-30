@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">CTL2 reversible task handover</title>
+  <desc id="desc">A structured task is encoded into a canonical compact payload and decoded back into the same task.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#284640" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="230" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="230" fill="#112a28"/>
+    <rect width="1000" height="230" fill="url(#grid)"/>
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#eaf4e6">
+      <g fill="#183a34" stroke="#527369" stroke-width="2">
+        <rect x="29" y="38" width="230" height="155" rx="12"/>
+        <rect x="368" y="38" width="264" height="155" rx="12" stroke="#c9ed83"/>
+        <rect x="741" y="38" width="230" height="155" rx="12"/>
+      </g>
+      <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="38" font-weight="600" text-anchor="middle">
+        <text x="144" y="106" fill="#c9ed83">{ }</text>
+        <text x="500" y="106" fill="#c9ed83">C2|…</text>
+        <text x="856" y="106" fill="#c9ed83">{ }</text>
+      </g>
+      <g text-anchor="middle" font-size="22" font-weight="600">
+        <text x="144" y="151">Structured task</text>
+        <text x="500" y="151">Canonical payload</text>
+        <text x="856" y="151">Same task</text>
+      </g>
+      <g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#bdd0bd">
+        <text x="314" y="91">encode</text>
+        <text x="686" y="91">decode</text>
+      </g>
+    </g>
+    <g fill="none" stroke="#c9ed83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M272 116H353m-10-7 10 7-10 7"/>
+      <path d="M647 116H726m-10-7 10 7-10 7"/>
+    </g>
+  </g>
+</svg>

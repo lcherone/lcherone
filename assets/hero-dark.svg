@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">Lawrence Cherone</title>
+  <desc id="desc">Software developer in the United Kingdom. An original LC monogram sits inside an interlocking geometric circuit.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#23453f" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="338" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="340" fill="#112a28"/>
+    <path d="M660 0H1000V340H594L660 274Z" fill="#183a34"/>
+    <rect x="586" width="414" height="340" fill="url(#grid)" opacity=".8"/>
+    <path d="M622 340V282L679 225V117L741 55H1000M950 340V276L892 218V130L934 88H1000" fill="none" stroke="#c9ed83" opacity=".5" stroke-width="1.5"/>
+    <path d="M598 0V45L628 75V122M1000 286H969L930 247H866" fill="none" stroke="#bdd0bd" opacity=".45" stroke-width="1.5"/>
+    <circle cx="679" cy="117" r="4" fill="#c9ed83"/>
+    <circle cx="934" cy="88" r="4" fill="#c9ed83"/>
+    <circle cx="628" cy="122" r="4" fill="#c9ed83"/>
+    <circle cx="930" cy="247" r="4" fill="#c9ed83"/>
+    <g transform="translate(758 170)">
+      <rect x="-108" y="-108" width="216" height="216" rx="46" transform="rotate(45)" fill="#112a28" stroke="#31514a" stroke-width="2"/>
+      <rect x="-91" y="-91" width="182" height="182" rx="34" transform="rotate(45)" fill="none" stroke="#c9ed83" stroke-opacity=".75" stroke-dasharray="3 9" stroke-width="2"/>
+      <!-- Interlocking L and C share the same geometric construction. -->
+      <path d="M-61-53V43H13" fill="none" stroke="#eaf4db" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M63-53H3L-17-33V10L3 30H63" fill="none" stroke="#c9ed83" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+      <rect x="55" y="-61" width="16" height="16" rx="2" fill="#c9ed83" stroke="#c9ed83" stroke-width="1"/>
+    </g>
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <rect x="47" y="43" width="14" height="14" rx="3" fill="#c9ed83"/>
+      <text x="74" y="56" fill="#bdd0bd" font-size="19" font-weight="650" letter-spacing="2.8">SOFTWARE DEVELOPER</text>
+      <text x="43" y="145" fill="#f2f5e9" font-size="82" font-weight="700" letter-spacing="-2.5">Lawrence</text>
+      <text x="43" y="227" fill="#f2f5e9" font-size="82" font-weight="700" letter-spacing="-2.5">Cherone<tspan fill="#c9ed83">.</tspan></text>
+      <path d="M48 257H510" stroke="#31514a" stroke-width="2"/>
+      <text x="48" y="291" fill="#bdd0bd" font-size="22" font-weight="500">United Kingdom</text>
+      <text x="513" y="291" fill="#bdd0bd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" text-anchor="end">@lcherone</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="338" rx="20" fill="none" stroke="#31514a" stroke-width="2"/>
+</svg>
