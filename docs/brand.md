@@ -1,29 +1,32 @@
 # Portfolio visual identity
 
-The LC identity takes familiar details of engineering work, including circuit traces, geometric grids and precise typography, and places them in a warm, editorial frame. Projects retain their own personalities and product identities within the collection.
+The LC identity takes familiar details of engineering work, including circuit traces, geometric grids and precise typography, and places them in a crisp graphite, white and electric-blue frame. Projects retain their own personalities and product identities within the collection.
 
 ## Creative direction
 
-A digital engineering journal was chosen for its balance of experimentation, practical software and accessible presentation. A more futuristic laboratory direction was explored conceptually through the grid and circuit motif. A quieter studio identity also informed the warm surfaces and type hierarchy. The journal direction lets genuine product captures carry most of the visual story.
+A digital engineering journal balances experimentation, practical software and accessible presentation. The circuit motif, cool neutral surfaces and blue accent create a technical editorial style that lets genuine product captures carry most of the visual story.
 
 ## Personal brand palette
 
 | Role | Colour | Hex |
 | --- | --- | --- |
-| Pine | Primary dark surface and light-theme text | `#112a28` |
-| Ivory | Light surface | `#f3f5ef` |
-| Citrus | Accent on dark pine | `#c9ed83` |
-| Evergreen | Accent on ivory | `#3f7150` |
-| Deep teal | High-contrast text on ivory | `#15342f` |
-| Muted sage | Secondary text on pine | `#bdd0bd` |
+| White | Light canvas and dark-theme headlines | `#ffffff` |
+| Cool mist | Light secondary surface | `#f3f6fa` |
+| Carbon | Primary light-theme text | `#111318` |
+| Graphite | Dark canvas and monogram tile | `#0b0d12` |
+| Slate | Dark cards and circuit illustrations | `#191e29` |
+| Silver | Light borders | `#d5dce6` |
+| Muted slate | Light-theme secondary text | `#526071` |
+| Electric blue | Light-theme actions and accents | `#2458d7` |
+| Sky blue | Dark-theme actions and accents | `#78a6ff` |
 
-Use citrus sparingly as an accent on darker surfaces, and evergreen on light surfaces for clear contrast. Use the geometric motif in illustrations and selected backgrounds with subdued contrast so it does not compete with product imagery.
+Use electric blue on light surfaces and sky blue on graphite surfaces for clear contrast. Use the geometric motif in illustrations and selected backgrounds with subdued contrast so it does not compete with product imagery. Keep shared portfolio and profile artwork in this cool palette. The Recently active artwork uses a cool mist surface with dark text, blue accents and silver borders.
 
 ## Typography and marks
 
 The scalable vector graphics use system sans-serif typography with strong headline weights and clear hierarchy. Monospace is reserved for exact structured data or short technical labels. Text intended to be read or copied belongs in HTML or Markdown, with useful descriptions for image links.
 
-The standalone [LC monogram](../assets/brand/monogram.svg) uses interlocking letters on a dark pine tile. The [light](../assets/hero-light.svg) and [dark](../assets/hero-dark.svg) personal banners are equivalent representations of the same identity. Keep their geometry and composition consistent when updating the colours or copy.
+The standalone [LC monogram](../assets/brand/monogram.svg) uses interlocking white and blue letters on a graphite tile. The [light](../assets/hero-light.svg) and [dark](../assets/hero-dark.svg) personal banners are equivalent representations of the same identity. Keep their geometry and composition consistent when updating the colours or copy.
 
 ## Project artwork
 
@@ -50,4 +53,4 @@ The six [project cards](../assets/projects/) share a flexible 880 × 440 format,
 
 The pre-rendered [social previews](../assets/social/) are 1280 × 640 PNG exports for the personal profile and the four flagship projects. Each uses the same artwork, colours and public-source captures as the corresponding profile card. `profile.png` is also suitable as the portfolio's sharing image. These files can be uploaded manually as GitHub social previews once repository owners approve changes to their public settings.
 
-To regenerate a flagship preview, open its project SVG in a browser at 1280 × 640 against the card's solid background colour and export a viewport screenshot at that exact size. For the personal preview, centre the dark profile banner on a pine 1280 × 640 canvas, leave 64 pixels of horizontal padding and add the short work-area summary below the banner. Inspect each export at reduced size for legibility and verify no edges are clipped.
+To regenerate a flagship preview, open its project SVG in a browser at 1280 × 640 against the card's solid background colour and export a viewport screenshot at that exact size. For the personal preview, centre the dark profile banner on a graphite 1280 × 640 canvas, leave 64 pixels of horizontal padding and add the short work-area summary below the banner. Inspect each export at reduced size for legibility and verify no edges are clipped.

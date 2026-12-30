@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
   <title id="title">Lawrence Cherone monogram</title>
-  <desc id="desc">Interlocking ivory L and citrus C on a pine-green rounded square.</desc>
-  <rect width="256" height="256" rx="54" fill="#112a28"/>
-  <rect x="24" y="24" width="208" height="208" rx="37" fill="none" stroke="#31514a" stroke-width="2"/>
+  <desc id="desc">Interlocking white L and electric-blue C on a graphite rounded square.</desc>
+  <rect width="256" height="256" rx="54" fill="#0b0d12"/>
+  <rect x="24" y="24" width="208" height="208" rx="37" fill="none" stroke="#303a4c" stroke-width="2"/>
   <g transform="translate(128 128) scale(1.23)">
-    <path d="M-61-53V43H13" fill="none" stroke="#eaf4db" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
-    <path d="M63-53H3L-17-33V10L3 30H63" fill="none" stroke="#c9ed83" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
-    <rect x="55" y="-61" width="16" height="16" rx="2" fill="#c9ed83"/>
+    <path d="M-61-53V43H13" fill="none" stroke="#f3f6fa" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M63-53H3L-17-33V10L3 30H63" fill="none" stroke="#78a6ff" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+    <rect x="55" y="-61" width="16" height="16" rx="2" fill="#78a6ff"/>
   </g>
 </svg>
