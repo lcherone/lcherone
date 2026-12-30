@@ -59,6 +59,11 @@ export function byActivity(a, b) {
   return String(b.pushedAt ?? '').localeCompare(String(a.pushedAt ?? '')) || a.name.localeCompare(b.name);
 }
 
+/** Sort known public GitHub star counts first, using public activity to break ties. */
+export function byStars(a, b) {
+  return (b.stars ?? -1) - (a.stars ?? -1) || byActivity(a, b);
+}
+
 /** Filter curated entries by indexed fields and the user's search terms. */
 export function filterProjects(projects, filters) {
   const terms = filters.query.toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -73,7 +78,7 @@ export function filterProjects(projects, filters) {
       (!filters.platform || project.platforms?.includes(filters.platform)) &&
       (!filters.status || project.status === filters.status) &&
       (!filters.activity || (filters.activity === 'older' ? elapsedDays > 365 : elapsedDays <= cutoff));
-  }).sort(filters.sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : byActivity);
+  }).sort(filters.sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : filters.sort === 'stars' ? byStars : byActivity);
 }
 
 /** Return the complete public inventory entries that are not curated projects. */

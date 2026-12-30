@@ -5,7 +5,13 @@
 
 # I build things I want to use.
 
-My everyday work is on the web. My own projects take me into native Mac apps, developer tooling, automation and artificial intelligence (AI). I'm interested in making complicated workflows feel simpler and exploring how software can behave in interesting new ways.
+I'm a software developer, problem solver and naturally curious builder. I'm interested in how things work, how they could work better, and what becomes possible when you approach a problem differently.
+
+My background is in web development and open-source software, but my interests extend well beyond the web. I enjoy exploring everything from Linux infrastructure, developer tooling and native macOS applications to experimental data formats, automation and agent-assisted software development.
+
+Many of my personal projects begin with a simple frustration, an unanswered question or a thought that something could be done better. I enjoy taking those ideas from an initial experiment to something genuinely useful, balancing technical ingenuity with thoughtful design, performance and usability.
+
+I value elegant engineering, practical solutions, continuous learning and sharing knowledge with the wider developer community. For me, building software is as much a creative pursuit as it is a technical one.
 
 **[Explore my software portfolio →](https://lcherone.github.io/lcherone/)** &nbsp;·&nbsp; [Gists](https://gist.github.com/lcherone) &nbsp;·&nbsp; [Stack Overflow](https://stackoverflow.com/users/661872/lawrence-cherone)
 

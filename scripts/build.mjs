@@ -1,6 +1,7 @@
 import { mkdir, cp, writeFile, readFile, rm, access } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { root, distDirectory, readJson, escapeMarkup } from './paths.mjs';
+import { socialLinks } from '../website/views.js';
 
 const profile = await readJson('data/profile.json');
 const projects = await readJson('data/projects.json');
@@ -59,7 +60,8 @@ async function buildHomePage(template) {
 
 /** Generate crawlable project detail pages that the website can progressively enhance. */
 async function buildProjectPages() {
-  const template = await readFile(resolve(root, 'website/index.html'), 'utf8');
+  const template = (await readFile(resolve(root, 'website/index.html'), 'utf8'))
+    .replace(/(<nav\b[^>]*\bid="footer-social-links"[^>]*>)[\s\S]*?(<\/nav>)/, (_match, opening, closing) => `${opening}${socialLinks(profile.links)}${closing}`);
   if (!mainPattern.test(template)) throw new Error('The website must provide a main element with id="main-content".');
   await buildHomePage(template);
   for (const project of projects) {

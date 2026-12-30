@@ -3,6 +3,41 @@ import {
   distinct, byActivity, otherRepositories, technologyCounts
 } from './catalogue.js';
 
+/** Render a decorative icon with consistent sizing and inherited colour. */
+function icon(name) {
+  return `<svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="icons.svg#${h(name)}"></use></svg>`;
+}
+
+/** Render a verified public GitHub star count when present in the snapshot. */
+function stars(project) {
+  if (!Number.isSafeInteger(project.stars) || project.stars < 0) return '';
+  const label = `${project.stars.toLocaleString('en-GB')} GitHub ${project.stars === 1 ? 'star' : 'stars'}`;
+  return `<span class="star-count" role="img" aria-label="${label}" title="${label}" data-stars="${project.stars}">${icon('star')}${project.stars.toLocaleString('en-GB')}</span>`;
+}
+
+/** Render the profile's public social destinations with icons and visible labels. */
+export function socialLinks(links = []) {
+  return links.map(link => {
+    const url = externalUrl(link.url);
+    return url ? `<a class="social-link" href="${url}">${icon(link.icon || 'globe')}<span>${h(link.label)}</span>${icon('arrow')}</a>` : '';
+  }).join('');
+}
+
+/** Present community totals and public profile links from the verified snapshot. */
+function communityStrip(inventory, profile) {
+  const original = inventory.filter(repo => !repo.fork);
+  const complete = original.length && original.every(repo => Number.isSafeInteger(repo.stars) && repo.stars >= 0);
+  const total = complete ? original.reduce((sum, repo) => sum + repo.stars, 0) : null;
+  const starredRepositories = externalUrl(`https://github.com/${encodeURIComponent(profile.username || 'lcherone')}?tab=repositories&sort=stargazers`);
+  return `<section class="container community-strip" aria-label="GitHub community and social links">
+    <div class="community-metrics">
+      ${total !== null ? `<a class="community-metric" href="${starredRepositories}">${icon('star')}<div><strong>${total.toLocaleString('en-GB')}</strong><span>GitHub stars on original repos</span></div>${icon('arrow')}</a>` : ''}
+      ${inventory.length ? `<a class="community-metric" href="#repositories">${icon('repo')}<div><strong>${inventory.length.toLocaleString('en-GB')}</strong><span>Public repositories</span></div>${icon('arrow')}</a>` : ''}
+    </div>
+    <div class="community-social"><h2>Find me elsewhere</h2><nav class="social-links" aria-label="Social profiles">${socialLinks(profile.links)}</nav></div>
+  </section>`;
+}
+
 /** Render a labelled external link only when its URL is valid. */
 function externalLink(url, label, className = '') {
   const link = externalUrl(url);
@@ -31,7 +66,7 @@ export function projectCard(project, options = {}) {
     <a class="project-card-link" href="${projectUrl(project)}">
       ${image}
       <div class="project-card-copy">
-        <div class="card-meta"><span>${h(project.category)}</span><span>${h(project.status)}</span></div>
+        <div class="card-meta"><span>${h(project.category)}</span><span>${h(project.status)}</span>${stars(project)}</div>
         <div class="card-title"><h3>${h(project.name)}</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
         <p>${h(project.summary)}</p>
         ${technologies(project.technologies, options.lead ? 5 : 3)}
@@ -80,14 +115,14 @@ export function constellationResults(projects, category) {
 }
 
 /** Render the home page as a portfolio introduction, showcase and evidence-based activity index. */
-export function homeView({ projects, profile }) {
+export function homeView({ projects, inventory, profile }) {
   const featured = projects.filter(project => project.selection === 'featured');
   const labFeature = projects.find(project => project.id === 'pip') || projects.find(project => project.selection === 'lab');
   const introduction = Array.isArray(profile.introduction) ? profile.introduction.join(' ') : profile.introduction;
   return `<section class="container home-hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <h1 id="hero-title">${h(profile.tagline || 'I build things I want to use.')}</h1>
-      <p>${h(introduction || "I'm Lawrence, a software developer from the United Kingdom. I work across the web, native Mac apps, developer tools and automation, exploring how useful software can make complicated workflows simpler.")}</p>
+      <p>${h(introduction || "I'm a software developer, problem solver and naturally curious builder.")}</p>
       <div class="hero-actions"><a class="primary-button" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="secondary-button" href="#lab">Visit the Lab <span aria-hidden="true">→</span></a></div>
       <div class="hero-location"><span class="location-dot" aria-hidden="true"></span>${h(profile.location || 'United Kingdom')}<span class="meta-divider" aria-hidden="true"></span>${h(profile.role || 'Software developer')}</div>
     </div>
@@ -98,6 +133,7 @@ export function homeView({ projects, profile }) {
       <div class="visual-caption" aria-hidden="true"><span>LC</span><span>@${h(profile.username || 'lcherone')}</span></div>
     </div>
   </section>
+  ${communityStrip(inventory, profile)}
   <section class="container section-space featured-section" aria-labelledby="featured-heading">
     <div class="section-heading"><div><h2 id="featured-heading">Selected projects</h2><p>My current software collection, from native development workspaces to practical tools and experiments.</p></div><a class="text-link" href="#projects">All projects <span aria-hidden="true">↗</span></a></div>
     <div class="featured-grid">${featured.map((project, index) => projectCard(project, { lead: index === 0, eager: index === 0 })).join('')}</div>
@@ -126,7 +162,7 @@ export function projectsView({ projects, inventory }, filters) {
         ${selectField('status', 'Status', [['', 'All statuses'], ...distinct(projects.map(project => project.status))], filters.status)}
         ${selectField('platform', 'Platform', [['', 'All platforms'], ...distinct(projects.flatMap(project => project.platforms ?? []))], filters.platform)}
         ${selectField('activity', 'Public activity', [['', 'Any date'], ['quarter', 'Last 90 days'], ['year', 'Last year'], ['older', 'Over a year ago']], filters.activity)}
-        ${selectField('sort', 'Sort by', [['recent', 'Most recent push'], ['name', 'Project name']], filters.sort)}
+        ${selectField('sort', 'Sort by', [['recent', 'Most recent push'], ['stars', 'Most GitHub stars'], ['name', 'Project name']], filters.sort)}
       </div>
       <button class="text-button" id="clear-filters" type="button">Clear filters</button>
     </form>
@@ -150,7 +186,7 @@ export function repositoryView({ inventory, projects }) {
     <a href="#projects" class="back-link">← Back to curated projects</a>
     <form id="repository-filters" class="filters" role="search" aria-label="Filter repositories">
       <div class="search-field"><label for="repository-search">Search repositories</label><input type="search" id="repository-search" name="query" placeholder="Repository name or description…" autocomplete="off"></div>
-      <div class="inventory-filter-grid">${selectField('language', 'Primary language', [['', 'All languages'], ...languages], '')}${selectField('ownership', 'Repository type', [['', 'All repositories'], ['own', 'Non-fork repositories'], ['fork', 'Upstream forks']], '')}</div>
+      <div class="inventory-filter-grid">${selectField('language', 'Primary language', [['', 'All languages'], ...languages], '')}${selectField('ownership', 'Repository type', [['', 'All repositories'], ['own', 'Non-fork repositories'], ['fork', 'Upstream forks']], '')}${selectField('sort', 'Sort by', [['recent', 'Most recent push'], ['stars', 'Most GitHub stars']], 'recent')}</div>
     </form>
     <div class="results-heading"><h2>Public repositories</h2><p id="repository-count" role="status"></p></div><ul class="repository-list" id="repository-results"></ul>
     <p class="small-note">GitHub's primary language is shown where available. Curated entries link to a project detail page.</p>
@@ -164,7 +200,7 @@ export function repositoryResults(projects, inventory) {
   return inventory.map(repo => {
     const project = curated.get(repo.repo.toLowerCase());
     const link = project ? projectUrl(project) : externalUrl(repo.repo);
-    return `<li><a href="${link}"><div><strong>${h(repo.name)}</strong><p>${h(repo.description || 'No public description provided.')}</p></div><div class="repository-meta"><span>${h(repo.language || 'Unspecified')}</span><span>${repo.fork ? 'Fork' : repo.archived ? 'Archived' : 'Non-fork'}</span><time datetime="${h(repo.pushedAt)}">${formatDate(repo.pushedAt)}</time></div><span class="row-arrow" aria-hidden="true">↗</span></a></li>`;
+    return `<li><a href="${link}"><div><strong>${h(repo.name)}</strong><p>${h(repo.description || 'No public description provided.')}</p></div><div class="repository-meta">${stars(repo)}<span>${h(repo.language || 'Unspecified')}</span><span>${repo.fork ? 'Fork' : repo.archived ? 'Archived' : 'Non-fork'}</span><time datetime="${h(repo.pushedAt)}">${formatDate(repo.pushedAt)}</time></div><span class="row-arrow" aria-hidden="true">↗</span></a></li>`;
   }).join('');
 }
 
@@ -198,7 +234,7 @@ export function detailView(project, projects, theme) {
   const architecture = Array.isArray(project.architecture) ? project.architecture.join(' ') : project.architecture;
   return `<section class="container detail-header">
     <a class="back-link" href="#projects">← Back to projects</a>
-    <div class="detail-hero ${visual ? '' : 'detail-no-art'}"><div class="detail-heading"><div class="detail-meta"><span>${h(project.category)}</span><span>${h(project.status)}</span></div><h1>${h(project.name)}</h1><p class="detail-summary">${h(project.summary)}</p><div class="hero-actions">${externalLink(project.repo, 'View repository', 'primary-button')}${project.demo ? externalLink(project.demo, 'Open live demo', 'secondary-button') : ''}</div></div>${visual}</div>
+    <div class="detail-hero ${visual ? '' : 'detail-no-art'}"><div class="detail-heading"><div class="detail-meta"><span>${h(project.category)}</span><span>${h(project.status)}</span>${stars(project)}</div><h1>${h(project.name)}</h1><p class="detail-summary">${h(project.summary)}</p><div class="hero-actions"><a class="primary-button" href="${externalUrl(project.repo)}">${icon('github')}View repository ${icon('arrow')}</a>${project.demo ? externalLink(project.demo, 'Open live demo', 'secondary-button') : ''}</div></div>${visual}</div>
   </section>
   <div class="container detail-layout"><div class="detail-main">
     <section class="detail-section"><h2>About this project</h2><p>${h(project.description || project.summary)}</p>${project.motivation ? `<h3>Why it exists</h3><p>${h(project.motivation)}</p>` : ''}</section>
@@ -265,14 +301,14 @@ function technologyChart(projects) {
 
 /** Render the personal identity, technology ecosystem and evidence-counted project interests. */
 export function aboutView({ projects, profile }) {
-  const about = Array.isArray(profile.about) ? profile.about : [profile.about || "I'm Lawrence, a software developer from the United Kingdom. I enjoy building practical applications, exploring software architecture and experimenting with creative ways to solve everyday problems."];
+  const about = Array.isArray(profile.about) ? profile.about : [profile.about || profile.introduction || "I'm a software developer, problem solver and naturally curious builder."];
   const technologyGroups = profile.technologyGroups || [
     { title: 'Web engineering', technologies: ['PHP', 'JavaScript', 'HTML', 'CSS', 'SCSS', 'Twig', 'MySQL'] },
     { title: 'Native applications', technologies: ['Swift', 'Rust', 'macOS'] },
     { title: 'Developer tooling', technologies: ['TypeScript', 'Git', 'Bash', 'Composer'] },
     { title: 'Intelligent systems and automation', technologies: ['AI integrations', 'Local-first applications', 'Automation'] }
   ];
-  return `<section class="container about-intro"><div><h1>About me</h1><div class="about-copy">${about.map(paragraph => `<p>${h(paragraph)}</p>`).join('')}</div><div class="about-links">${(profile.links || []).map(link => externalLink(link.url, link.label, 'text-link')).join('')}</div></div><div class="about-identity"><img src="assets/hero-light.svg" data-light-src="assets/hero-light.svg" data-dark-src="assets/hero-dark.svg" alt="Lawrence Cherone, software developer, United Kingdom"></div></section>
+  return `<section class="container about-intro"><div><h1>About me</h1><div class="about-copy">${about.map(paragraph => `<p>${h(paragraph)}</p>`).join('')}</div><nav class="about-links social-links" aria-label="Social profiles">${socialLinks(profile.links)}</nav></div><div class="about-identity"><img src="assets/hero-light.svg" data-light-src="assets/hero-light.svg" data-dark-src="assets/hero-dark.svg" alt="Lawrence Cherone, software developer, United Kingdom"></div></section>
   <section class="container section-space about-technologies"><div><h2>My technology ecosystem</h2><p>My day-to-day background spans web development, with personal projects across native applications, developer tooling and automation.</p><div class="technology-groups">${technologyGroups.map(group => `<section><h3>${h(group.title)}</h3><p>${h(group.technologies.join(' · '))}</p></section>`).join('')}</div></div><div class="chart-panel"><h2>Languages and tools in use</h2><p>Frequency across the curated portfolio, based on its documented technology labels.</p>${technologyChart(projects)}</div></section>
   ${constellation(projects)}`;
 }

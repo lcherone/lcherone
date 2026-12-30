@@ -1,4 +1,4 @@
-import { loadCatalogue, filterProjects, byActivity } from './catalogue.js';
+import { loadCatalogue, filterProjects, byActivity, byStars } from './catalogue.js';
 import {
   homeView, projectsView, projectResults, repositoryView, repositoryResults,
   detailView, labView, timelineView, aboutView, releasesView, notFoundView, constellationResults
@@ -125,7 +125,7 @@ function updateRepositoryResults(form) {
   const results = catalogue.inventory.filter(repo => {
     const searchable = [repo.name, repo.description, repo.language, ...(repo.topics || [])].join(' ').toLowerCase();
     return searchable.includes(query) && (!language || repo.language === language) && (!ownership || (ownership === 'fork' ? repo.fork : !repo.fork));
-  }).sort(byActivity);
+  }).sort(values.get('sort') === 'stars' ? byStars : byActivity);
   document.getElementById('repository-results').innerHTML = repositoryResults(catalogue.projects, results);
   document.getElementById('repository-count').textContent = `${results.length} of ${catalogue.inventory.length} repositories`;
 }

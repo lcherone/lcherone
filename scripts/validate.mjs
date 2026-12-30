@@ -55,6 +55,7 @@ for (const repo of inventory) {
   requireCondition(isOwnedRepository(repo.repo, profile.username), `Unrelated repository in inventory: ${repo.repo}`);
   requireCondition(!excluded.has(repo.name.toLowerCase()), `Excluded repository in inventory: ${repo.name}`);
   requireCondition(!publicRepos.has(repo.repo.toLowerCase()), `Duplicate inventory repository: ${repo.repo}`);
+  requireCondition(repo.stars === undefined || (Number.isSafeInteger(repo.stars) && repo.stars >= 0), `${repo.name}: invalid public star count`);
   publicRepos.set(repo.repo.toLowerCase(), repo);
 }
 const projectIds = new Set(projects.map(project => project.id));
@@ -65,6 +66,7 @@ for (const project of projects) {
   requireCondition(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.id), `Invalid project ID: ${context}`);
   const repo = publicRepos.get(project.repo.toLowerCase());
   requireCondition(repo && !repo.fork, `${context}: curated repository must be a public, non-fork inventory entry`);
+  requireCondition(project.stars === undefined || (Number.isSafeInteger(project.stars) && project.stars >= 0 && repo?.stars === project.stars), `${context}: invalid or inconsistent public star count`);
   requireCondition(['featured', 'lab', 'collection'].includes(project.selection), `${context}: invalid selection`);
   for (const field of ['name', 'summary', 'description', 'motivation', 'category', 'status']) {
     requireCondition(typeof project[field] === 'string' && project[field].trim().length > 0, `${context}: missing ${field}`);
@@ -84,7 +86,7 @@ for (const project of projects) {
   await validateAsset(project.screenshot, context);
   await validateAsset(project.screenshotDark, context);
 }
-for (const file of ['website/index.html', 'website/styles.css', 'website/app.js', 'website/views.js', 'website/catalogue.js']) {
+for (const file of ['website/index.html', 'website/styles.css', 'website/app.js', 'website/views.js', 'website/catalogue.js', 'website/icons.svg']) {
   try {
     await access(resolve(root, file));
   } catch {

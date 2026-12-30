@@ -5,14 +5,19 @@
   "location": "United Kingdom",
   "siteUrl": "https://lcherone.github.io/lcherone/",
   "tagline": "I build things I want to use.",
-  "introduction": "I'm Lawrence, a software developer from the United Kingdom. My everyday work is on the web, and I enjoy experimenting with native Mac apps, developer tools, artificial intelligence and automation.",
-  "about": "I like finding the practical problem in a complicated workflow and seeing how far I can take an idea. My personal projects range from small PHP utilities and Linux tooling to native macOS applications, data formats and experiments with agent-assisted development. I enjoy working across the whole experience, from the way an application feels to the engineering that makes it work.",
+  "introduction": "I'm a software developer, problem solver and naturally curious builder. I'm interested in how things work, how they could work better, and what becomes possible when you approach a problem differently.",
+  "about": [
+    "I'm a software developer, problem solver and naturally curious builder. I'm interested in how things work, how they could work better, and what becomes possible when you approach a problem differently.",
+    "My background is in web development and open-source software, but my interests extend well beyond the web. I enjoy exploring everything from Linux infrastructure, developer tooling and native macOS applications to experimental data formats, automation and agent-assisted software development.",
+    "Many of my personal projects begin with a simple frustration, an unanswered question or a thought that something could be done better. I enjoy taking those ideas from an initial experiment to something genuinely useful, balancing technical ingenuity with thoughtful design, performance and usability.",
+    "I value elegant engineering, practical solutions, continuous learning and sharing knowledge with the wider developer community. For me, building software is as much a creative pursuit as it is a technical one."
+  ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/lcherone" },
-    { "label": "Gists", "url": "https://gist.github.com/lcherone" },
-    { "label": "Stack Overflow", "url": "https://stackoverflow.com/users/661872/lawrence-cherone" },
-    { "label": "Cherone.co.uk", "url": "https://cherone.co.uk" },
-    { "label": "Keybase", "url": "https://keybase.io/lcherone" }
+    { "label": "GitHub", "url": "https://github.com/lcherone", "icon": "github" },
+    { "label": "Gists", "url": "https://gist.github.com/lcherone", "icon": "code" },
+    { "label": "Stack Overflow", "url": "https://stackoverflow.com/users/661872/lawrence-cherone", "icon": "stack" },
+    { "label": "Cherone.co.uk", "url": "https://cherone.co.uk", "icon": "globe" },
+    { "label": "Keybase", "url": "https://keybase.io/lcherone", "icon": "key" }
   ],
   "technologyGroups": [
     { "title": "Web engineering", "technologies": ["PHP", "JavaScript", "HTML", "CSS", "SCSS", "Twig", "MySQL"] },

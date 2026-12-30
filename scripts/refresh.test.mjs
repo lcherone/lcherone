@@ -20,12 +20,13 @@ test('refresh is public-only, preserves curation, and commits no artificial acti
   const repo = inventory.find(item => item.repo === target.repo);
   const self = inventory.find(item => item.name.toLowerCase() === profile.username.toLowerCase());
   const updatedDate = '2027-01-01T00:00:00Z';
-  const state = { failReleases: false, returnPrivate: false, selfDate: updatedDate, pages: [] };
+  const state = { failReleases: false, returnPrivate: false, invalidStars: false, selfDate: updatedDate, pages: [] };
   const upstream = inventory.map((item, index) => ({
     id: index + 1, name: item.name, html_url: item.repo, description: item.description,
     language: item.language, topics: item.topics, default_branch: item.defaultBranch,
     created_at: item.createdAt, pushed_at: item.id === repo.id ? updatedDate : item.pushedAt,
     archived: item.archived, fork: item.fork, has_pages: item.hasPages, private: false,
+    stargazers_count: item.id === repo.id ? (item.stars ?? 0) + 1 : (item.stars ?? 0),
     visibility: 'public', owner: { login: profile.username },
   }));
   const releaseByName = new Map(projects.map(item => [item.repo.split('/').pop(), item.latestRelease]));
@@ -43,6 +44,7 @@ test('refresh is public-only, preserves curation, and commits no artificial acti
         ...item,
         pushed_at: item.name === self?.name ? state.selfDate : item.pushed_at,
         private: state.returnPrivate && item.name === repo.name,
+        stargazers_count: state.invalidStars && item.name === repo.name ? -1 : item.stargazers_count,
       }));
     } else if (url.pathname.endsWith('/releases/latest')) {
       const name = decodeURIComponent(url.pathname.split('/')[3]);
@@ -83,7 +85,9 @@ test('refresh is public-only, preserves curation, and commits no artificial acti
     const first = await snapshot();
     const refreshed = JSON.parse(first[0]).find(item => item.id === target.id);
     assert.equal(refreshed.pushedAt, updatedDate);
-    assert.deepEqual({ ...refreshed, pushedAt: target.pushedAt }, target);
+    assert.equal(refreshed.stars, (target.stars ?? 0) + 1);
+    assert.equal(JSON.parse(first[1]).find(item => item.id === repo.id).stars, refreshed.stars);
+    assert.deepEqual({ ...refreshed, pushedAt: target.pushedAt, stars: target.stars }, { ...target, stars: target.stars });
     if (self) assert.equal(JSON.parse(first[1]).find(item => item.id === self.id).pushedAt, self.pushedAt);
 
     state.selfDate = '2027-01-02T00:00:00Z';
@@ -98,6 +102,10 @@ test('refresh is public-only, preserves curation, and commits no artificial acti
     await assert.rejects(refresh(), /Non-public or unrelated repository/);
     assert.deepEqual(await snapshot(), first, 'A private repository must not enter the snapshot.');
     state.returnPrivate = false;
+    state.invalidStars = true;
+    await assert.rejects(refresh(), /Invalid public star count/);
+    assert.deepEqual(await snapshot(), first, 'Invalid star metadata must not replace snapshots.');
+    state.invalidStars = false;
 
     await writeFile(resolve(directory, 'data/profile.json'), JSON.stringify({ ...profile, excludedRepositories: [repo.name] }));
     await refresh();

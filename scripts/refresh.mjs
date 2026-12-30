@@ -43,6 +43,9 @@ async function discover() {
           !isOwnedRepository(repository.html_url, username) || repository.visibility === 'internal') {
         throw new Error('Non-public or unrelated repository returned by the public discovery endpoint.');
       }
+      if (!Number.isSafeInteger(repository.stargazers_count) || repository.stargazers_count < 0) {
+        throw new Error(`Invalid public star count for ${repository.name}.`);
+      }
       if (ids.has(repository.id)) throw new Error('Pagination returned a duplicate repository. Retry the refresh.');
       ids.add(repository.id);
       all.push(repository);
@@ -70,6 +73,7 @@ async function discover() {
         : repository.pushed_at,
       archived: repository.archived,
       fork: repository.fork,
+      stars: repository.stargazers_count,
       hasPages: repository.has_pages,
     }))
     .sort((a, b) => a.id.localeCompare(b.id));
@@ -110,6 +114,7 @@ async function refreshProjects(inventory) {
       language: repository.language,
       createdAt: repository.createdAt,
       pushedAt: repository.pushedAt,
+      stars: repository.stars,
       latestRelease: await latestRelease(repository),
       related: project.related.filter(id => ids.has(id)),
     });

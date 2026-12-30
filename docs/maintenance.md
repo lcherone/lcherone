@@ -27,7 +27,7 @@ npm run refresh
 npm run build
 ```
 
-The refresh queries the public user endpoint through every page of repositories, verifies the reported repository count, and retrieves each curated project's current stable release. It accepts an optional `GH_TOKEN` environment variable for GitHub's authenticated rate limit. The GitHub Actions workflow supplies its built-in repository-scoped token, so no additional secret is required. A local request without a token is subject to GitHub's lower anonymous request limit.
+The refresh queries the public user endpoint through every page of repositories, verifies the reported repository count, records verified GitHub star counts, and retrieves each curated project's current stable release. The homepage totals stars across non-fork public repositories only; individual counts appear on project cards, project pages and the repository inventory. It accepts an optional `GH_TOKEN` environment variable for GitHub's authenticated rate limit. The GitHub Actions workflow supplies its built-in repository-scoped token, so no additional secret is required. A local request without a token is subject to GitHub's lower anonymous request limit.
 
 The refresh preserves editorial descriptions, branding, screenshots, relationship selections and project categorisation. Newly discovered repositories enter the inventory for review. Curated entries absent from the verified public inventory are omitted, as are entries on the exclusion list. The `pushedAt` value for the profile repository itself is held at the initial snapshot to avoid a bot commit creating another apparent metadata change on every subsequent refresh.
 
