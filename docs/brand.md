@@ -20,7 +20,7 @@ A digital engineering journal balances experimentation, practical software and a
 | Electric blue | Light-theme actions and accents | `#2458d7` |
 | Sky blue | Dark-theme actions and accents | `#78a6ff` |
 
-Use electric blue on light surfaces and sky blue on graphite surfaces for clear contrast. Use the geometric motif in illustrations and selected backgrounds with subdued contrast so it does not compete with product imagery. Keep shared portfolio and profile artwork in this cool palette. The Recently active artwork uses a cool mist surface with dark text, blue accents and silver borders.
+Use electric blue on light surfaces and sky blue on graphite surfaces for clear contrast. Use the geometric motif in illustrations and selected backgrounds with subdued contrast so it does not compete with product imagery. Keep shared portfolio and profile artwork in this cool palette. The Recently active artwork uses a cool mist surface with dark text, blue accents and silver borders. Keep it compact at 440 pixels wide with 16-pixel project names to match surrounding README text.
 
 ## Typography and marks
 

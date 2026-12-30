@@ -22,7 +22,7 @@ My everyday work is on the web. My own projects take me into native Mac apps, de
 
 ## Recently active
 
-<a href="https://lcherone.github.io/lcherone/#timeline"><img src="assets/generated/activity.svg" alt="Recent public repository activity for selected projects. Explore the portfolio timeline for more details." width="1000"></a>
+<a href="https://lcherone.github.io/lcherone/#timeline"><img src="assets/generated/activity.svg" alt="Recent public repository activity for selected projects. Explore the portfolio timeline for more details." width="440"></a>
 
 ## Workbench and experiments
 
