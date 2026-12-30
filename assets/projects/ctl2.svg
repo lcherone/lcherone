@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" role="img" aria-labelledby="title desc">
+  <title id="title">CTL2</title>
+  <desc id="desc">CTL2 is a reversible codec for validated task handovers. A conceptual diagram shows structured task, canonical payload and the same task after decoding.</desc>
+  <defs>
+    <clipPath id="card-frame"><rect x="1" y="1" width="878" height="438" rx="25"/></clipPath>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3f5974" stroke-width="1" opacity=".48"/></pattern>
+  </defs>
+  <g clip-path="url(#card-frame)">
+    <rect width="880" height="440" fill="#07172c"/>
+    <path d="M520 0H880V440H384L520 304Z" fill="#0e233b"/>
+    <path d="M520 0H880V440H384L520 304Z" fill="url(#grid)"/>
+    <path d="M880 108H759L705 162H646M880 346H838L786 398H684" fill="none" stroke="#cfff2e" opacity=".35" stroke-width="1.5"/>
+    <circle cx="705" cy="162" r="4" fill="#cfff2e" opacity=".65"/>
+    <circle cx="786" cy="398" r="4" fill="#cfff2e" opacity=".65"/>
+    <svg x="38" y="33" width="62" height="62" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#07172c"/>
+  <path d="M25 17 11 32l14 15M39 17l14 15-14 15" fill="none" stroke="#cfff2e" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <text x="116" y="76" font-size="48" font-weight="750" letter-spacing="-1.9" fill="#f2f8ff">CTL2</text>
+      <text x="40" y="149" font-size="22" font-weight="650" letter-spacing="1.2" fill="#a9c1e1">DETERMINISTIC CODEC</text>
+      <text x="37" y="208" fill="#f2f8ff" font-size="42" font-weight="700" letter-spacing="-1.4">Reversible agent</text><text x="37" y="257" fill="#f2f8ff" font-size="42" font-weight="700" letter-spacing="-1.4">task handovers.</text>
+      <path d="M40 345H355" stroke="#3f5974" stroke-width="2"/>
+      <text x="40" y="384" font-size="22" font-weight="550" fill="#a9c1e1">TypeScript  ·  Serialization</text>
+      <text x="442" y="418" font-size="17" font-weight="550" fill="#a9c1e1">Codec contract · conceptual diagram</text>
+    </g>
+    <g transform="translate(814 52)" stroke="#cfff2e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="23" stroke="#3f5974"/>
+      <path d="M-8 8L8-8M-6-8H8V6"/>
+    </g>
+    <!-- Conceptual diagram of the published codec contract, not a product interface. -->
+    <g transform="translate(450 95)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" text-anchor="middle">
+      <rect x="0" y="0" width="378" height="72" rx="12" fill="#102941" stroke="#416274" stroke-width="2"/>
+      <text x="189" y="43" font-size="28" font-weight="650" fill="#dcf0ff">{ task }</text>
+      <path d="M139 72v24l-7-7m7 7 7-7M239 96V72l-7 7m7-7 7 7" stroke="#cfff2e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect x="0" y="110" width="378" height="72" rx="12" fill="#cfff2e"/>
+      <text x="189" y="156" font-size="31" font-weight="750" fill="#07172c">C2|…</text>
+      <path d="M139 182v25l-7-7m7 7 7-7M239 207v-25l-7 7m7-7 7 7" stroke="#cfff2e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <rect x="0" y="220" width="378" height="72" rx="12" fill="#102941" stroke="#416274" stroke-width="2"/>
+      <text x="189" y="263" font-size="27" font-weight="650" fill="#dcf0ff">{ same task }</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="438" rx="25" stroke="#3f5974" stroke-width="2" fill="none"/>
+</svg>

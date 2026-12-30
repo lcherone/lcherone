@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Explore Lawrence Cherone's independent software projects, developer tools, native Mac applications and experiments.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lawrence Cherone · Software developer">
+  <meta property="og:description" content="A collection of software projects, experiments and tools built around practical ideas.">
+  <meta property="og:image" content="https://lcherone.github.io/lcherone/assets/social/profile.png">
+  <link rel="icon" href="assets/brand/monogram.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Lawrence Cherone's public project releases" href="feed.xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Lawrence Cherone · Software developer</title>
+  <script>
+    try {
+      const preference = localStorage.getItem('lc-theme');
+      if (preference === 'light' || preference === 'dark') document.documentElement.dataset.theme = preference;
+    } catch (error) {
+      // The site's system theme remains available without browser storage.
+    }
+  </script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="#home" aria-label="Lawrence Cherone home">
+        <img src="assets/brand/monogram.svg" alt="" width="40" height="40">
+        <span>Lawrence Cherone</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span class="menu-icon" aria-hidden="true"></span></button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#lab">The Lab</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#about">About</a>
+        <a href="#releases">Releases</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Theme</span></button>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1" aria-busy="true">
+    <section class="container loading-state" aria-live="polite">
+      <h1>Lawrence Cherone</h1>
+      <p>Loading the software portfolio…</p>
+    </section>
+    <noscript>
+      <section class="container loading-state">
+        <h2>Explore my work on GitHub</h2>
+        <p>JavaScript is needed for portfolio navigation. My software projects and documentation are also available directly on <a href="https://github.com/lcherone">GitHub</a>.</p>
+      </section>
+    </noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-identity">
+        <img src="assets/brand/monogram.svg" alt="" width="38" height="38">
+        <div><strong>Lawrence Cherone</strong><span>Software developer · United Kingdom</span></div>
+      </div>
+      <nav aria-label="Elsewhere" class="footer-links">
+        <a href="https://github.com/lcherone">GitHub</a>
+        <a href="https://gist.github.com/lcherone">Gists</a>
+        <a href="https://cherone.co.uk">Website</a>
+        <a href="https://stackoverflow.com/users/661872/lawrence-cherone">Stack Overflow</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

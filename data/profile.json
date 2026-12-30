@@ -1,0 +1,24 @@
+{
+  "username": "lcherone",
+  "name": "Lawrence Cherone",
+  "role": "Software developer",
+  "location": "United Kingdom",
+  "siteUrl": "https://lcherone.github.io/lcherone/",
+  "tagline": "I build things I want to use.",
+  "introduction": "I'm Lawrence, a software developer from the United Kingdom. My everyday work is on the web, and I enjoy experimenting with native Mac apps, developer tools, artificial intelligence and automation.",
+  "about": "I like finding the practical problem in a complicated workflow and seeing how far I can take an idea. My personal projects range from small PHP utilities and Linux tooling to native macOS applications, data formats and experiments with agent-assisted development. I enjoy working across the whole experience, from the way an application feels to the engineering that makes it work.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/lcherone" },
+    { "label": "Gists", "url": "https://gist.github.com/lcherone" },
+    { "label": "Stack Overflow", "url": "https://stackoverflow.com/users/661872/lawrence-cherone" },
+    { "label": "Cherone.co.uk", "url": "https://cherone.co.uk" },
+    { "label": "Keybase", "url": "https://keybase.io/lcherone" }
+  ],
+  "technologyGroups": [
+    { "title": "Web engineering", "technologies": ["PHP", "JavaScript", "HTML", "CSS", "SCSS", "Twig", "MySQL"] },
+    { "title": "Native applications", "technologies": ["Swift", "Rust", "macOS", "Electron"] },
+    { "title": "Developer tooling", "technologies": ["TypeScript", "Node.js", "Git", "Composer", "Bash"] },
+    { "title": "Intelligent systems & automation", "technologies": ["Codex", "Browser automation", "Local-first applications", "Software architecture"] }
+  ],
+  "excludedRepositories": []
+}

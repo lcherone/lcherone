@@ -1,83 +1,52 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Lawrence Cherone · Software Developer · United Kingdom · @lcherone" width="1000">
+  <img src="assets/hero-light.svg" alt="Lawrence Cherone · Software developer · United Kingdom · @lcherone" width="1000">
 </picture>
 
 # I build things I want to use.
 
-I'm Lawrence, a software developer from the United Kingdom. My everyday work is on the web, and I enjoy experimenting with native Mac apps, developer tools, artificial intelligence (AI) and automation. I'm drawn to complicated workflows that could be simpler, from how an application feels to use to how it works under the hood.
+My everyday work is on the web. My own projects take me into native Mac apps, developer tooling, automation and artificial intelligence (AI). I'm interested in making complicated workflows feel simpler and exploring how software can behave in interesting new ways.
 
-[Website](https://cherone.co.uk) · [Gists](https://gist.github.com/lcherone) · [Stack Overflow](https://stackoverflow.com/users/661872/lawrence-cherone) · [Repositories](https://github.com/lcherone?tab=repositories)
+**[Explore my software portfolio →](https://lcherone.github.io/lcherone/)** &nbsp;·&nbsp; [Gists](https://gist.github.com/lcherone) &nbsp;·&nbsp; [Stack Overflow](https://stackoverflow.com/users/661872/lawrence-cherone)
 
-## Selected projects
+## Selected creations
 
-### [Blueprint](https://github.com/lcherone/BluePrint)
+<p align="center">
+  <a href="https://github.com/lcherone/BluePrint"><img src="assets/projects/blueprint.svg" width="390" alt="Blueprint. A native Mac workspace for planning, comparing designs and building software with Codex. Swift and macOS."></a>
+  <a href="https://github.com/lcherone/CodeTrace"><img src="assets/projects/codetrace.svg" width="390" alt="Trace. Follow PHP behaviour, its callers and Composer packages through a source-backed relationship graph. TypeScript, PHP and Git."></a>
+  <a href="https://github.com/lcherone/DropBoxMate"><img src="assets/projects/dropboxmate.svg" width="390" alt="DropBoxMate. Back up, synchronise and archive Mac folders through Dropbox using different storage policies. Rust, Swift and macOS."></a>
+  <a href="https://github.com/lcherone/ctl2"><img src="assets/projects/ctl2.svg" width="390" alt="CTL2. A compact, reversible codec for exact structured task handovers. TypeScript and serialization."></a>
+</p>
 
-**From the first idea to working software.** A native macOS workspace for planning, designing and building with Codex. I wanted a place for ideas, visual references, specifications and approved development tasks to evolve together, without losing the thread of a project.
+[Try the interactive CTL2 playground](https://lcherone.github.io/ctl2/) &nbsp;·&nbsp; [Browse all projects](https://lcherone.github.io/lcherone/#projects)
 
-`Swift` · `macOS` · `Codex`
+## Recently active
 
-<!-- Screenshot from Blueprint's public Fieldnote Studio demonstration. -->
-<a href="https://github.com/lcherone/BluePrint"><img src="assets/portfolio/blueprint.webp" alt="Blueprint's planning conversation alongside two design concepts for a sample hiking journal" width="1000"></a>
+<a href="https://lcherone.github.io/lcherone/#timeline"><img src="assets/generated/activity.svg" alt="Recent public repository activity for selected projects. Explore the portfolio timeline for more details." width="1000"></a>
 
-### [Trace](https://github.com/lcherone/CodeTrace)
+## Workbench and experiments
 
-**Understand the code behind the code.** Trace is a Visual Studio Code extension and local companion for exploring PHP behaviour across classes, Composer packages and Git history. Its relationship graph keeps the source, revision and confidence of each connection visible, making it easier to reason about the impact of changes in a complex codebase.
+<p align="center">
+  <a href="https://github.com/lcherone/Pip"><img src="assets/projects/pip.svg" width="390" alt="Pip. A procedurally animated desktop puppy with local habits, window explorations and optional Codex assistance. Original brand illustration."></a>
+  <a href="https://github.com/lcherone/CodexQuota"><img src="assets/projects/codexquota.svg" width="390" alt="Codex Quota. A native Swift menu-bar app for putting daily AI usage in the context of a weekly allowance. Actual interface with sample data."></a>
+</p>
 
-`TypeScript` · `PHP static analysis` · `Composer` · `Git`
+- [Verifact](https://github.com/lcherone/Verifact) · A Rust experiment in local test discovery with an embedded Chromium browser.
+- [JSON Mesh](https://github.com/lcherone/mesh-json-network) · Exploring encrypted, brokered exchange between independently operated nodes.
+- [Cloud Developer](https://github.com/lcherone/cloud-developer) · An earlier PHP content management system for editing the application inside the application.
+- [Sharp experiment](https://github.com/lcherone/sharp-test) · Visualising how resized images appear in cropped web layouts.
 
-<!-- Public fixture-backed Trace relationship graph, captured in both themes. -->
-<a href="https://github.com/lcherone/CodeTrace">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/trace-dark.webp">
-    <img src="assets/portfolio/trace-light.webp" alt="Trace relationship graph with method callers, inherited contracts, package consumers, revision history and evidence inspector" width="1000">
-  </picture>
-</a>
-
-### [DropBoxMate](https://github.com/lcherone/DropBoxMate)
-
-**Keep files where they make sense to you.** A macOS application for backing up, synchronising and archiving files through a local Dropbox folder. It makes storage policies, conflict review and verified archives approachable, while keeping active projects accessible at their original paths.
-
-`Rust` · `Swift` · `macOS` · `Filesystem automation`
-
-<!-- Cropped public DropBoxMate screenshot with sample managed storage items. -->
-<a href="https://github.com/lcherone/DropBoxMate"><img src="assets/portfolio/dropboxmate.webp" alt="DropBoxMate showing sample folders managed with backup, sync, archive and Dropbox reference policies" width="1000"></a>
-
-### [CTL2](https://github.com/lcherone/ctl2)
-
-**Make task handovers predictable.** A compact, reversible TypeScript codec for transferring structured tasks between agents and workers. The same validated input always produces the same canonical payload, with strict decoding and explicit limits. I built it to make handovers easier to inspect, compare and reproduce.
-
-`TypeScript` · `Serialization` · `Agent tooling`
-
-<a href="https://github.com/lcherone/ctl2"><img src="assets/portfolio/ctl2.svg" alt="CTL2 encodes a structured task into a canonical payload and decodes it back into the same task" width="1000"></a>
-
-[Try the interactive CTL2 playground](https://lcherone.github.io/ctl2/)
-
-## More from my workbench
-
-- **[Codex Quota](https://github.com/lcherone/CodexQuota)** · A native Swift menu-bar app for pacing Codex usage across the week, with daily budgets and account history.
-- **[Pip](https://github.com/lcherone/Pip)** · A procedurally animated desktop puppy for the Mac. An experiment in character animation, window geometry and optional AI-assisted interaction, built with TypeScript, Electron and Swift.
-- **[Verifact](https://github.com/lcherone/Verifact)** · An experimental Rust testing workspace with local test discovery, a command-line tool and an embedded Chromium browser controlled by Playwright.
-- **[Harvest Time Companion](https://github.com/lcherone/harvest-time-companion)** · A local-first companion that turns browser, Jira and GitHub activity into reviewable time entries using Node.js and Fastify.
-- **[LXD-UI](https://github.com/lcherone/LXD-UI)** · An earlier Electron and Vue desktop interface for managing Linux containers, images, snapshots and terminal sessions.
-- **[PHP Petname](https://github.com/lcherone/php-petname)** · A small Composer library for generating memorable random names from adverbs, adjectives and animals.
+[Explore the lab](https://lcherone.github.io/lcherone/#lab) &nbsp;·&nbsp; [Browse my repositories](https://github.com/lcherone?tab=repositories)
 
 ## What I work with
 
-**Web development** · PHP, JavaScript, HTML, CSS, SCSS, Twig, MySQL<br>
-**Developer tooling** · TypeScript, Node.js, Git, Composer, Bash, browser automation<br>
-**Desktop applications** · Swift, Rust, macOS, Electron<br>
-**Engineering interests** · Software architecture, local-first applications, practical AI integrations and automation
+**Web engineering** · PHP, JavaScript, HTML, CSS, SCSS, Twig, MySQL<br>
+**Native applications** · Swift, Rust, macOS, Electron<br>
+**Developer tools** · TypeScript, Node.js, Git, Composer, Bash, browser automation<br>
+**Explorations** · Software architecture, local-first apps, AI-assisted workflows, creative interaction
 
-## Things I'm exploring
+## Elsewhere
 
-- How to make agent-assisted software development more deliberate and easier to follow, from an initial idea to an approved task.
-- Native Mac applications that make useful information and repetitive workflows accessible without getting in the way.
-- Static analysis, dependency graphs and deterministic data formats that help explain how software behaves.
-- Creative experiments where animation, interaction and software meet.
+[Personal website](https://cherone.co.uk) · [GitHub activity](https://github.com/lcherone?tab=overview) · [Keybase](https://keybase.io/lcherone) · [Buy me a coffee](https://paypal.me/lcherone)
 
-## Around the web
-
-I've been sharing projects and experiments here for years, from PHP utilities to native desktop applications. You can explore the [full repository collection](https://github.com/lcherone?tab=repositories) or see my [GitHub activity](https://github.com/lcherone?tab=overview).
-
-[Personal website](https://cherone.co.uk) · [Stack Overflow](https://stackoverflow.com/users/661872/lawrence-cherone) · [Keybase](https://keybase.io/lcherone) · [Buy me a coffee](https://paypal.me/lcherone)
+![GitHub stats](https://github-readme-stats-iota-mocha-40.vercel.app/api?username=lcherone&show=reviews,prs_merged,prs_merged_percentage&show_icons=true&theme=transparent)

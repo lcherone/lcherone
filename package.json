@@ -1,0 +1,15 @@
+{
+  "name": "lcherone-portfolio",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/validate.mjs && node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "refresh": "node scripts/refresh.mjs",
+    "generate": "node scripts/generate.mjs",
+    "test": "node --test scripts/refresh.test.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check:links": "node scripts/check-links.mjs"
+  }
+}

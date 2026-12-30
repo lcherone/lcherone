@@ -1,0 +1,1893 @@
+[
+  {
+    "id": "blueprint",
+    "name": "Blueprint",
+    "repo": "https://github.com/lcherone/BluePrint",
+    "category": "Developer tooling",
+    "summary": "A native Mac workspace for taking software from idea to implementation.",
+    "description": "Explore an idea, compare visual directions, keep a living specification and approve development work from one workspace. Blueprint brings creative planning and Codex-assisted development together in native macOS.",
+    "motivation": "Keep the reasoning, reference designs and decisions attached to a project as it moves into implementation.",
+    "technologies": [
+      "Swift",
+      "macOS",
+      "Codex"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "status": "Active",
+    "features": [
+      "Idea Studio and project workbooks",
+      "Side-by-side comparison of responsive design concepts",
+      "Reviewable task proposals and ordered development queues",
+      "Improvement review and development reports"
+    ],
+    "highlights": [
+      "Native Swift package targets macOS 15",
+      "Local project files and conversational planning connect creative and implementation work",
+      "Approved scope remains visible as development proceeds"
+    ],
+    "architecture": "The native Swift workspace brings together a conversation, Markdown workbook, local design references, project files and development tasks. Codex is integrated through the documented workflow.",
+    "related": [
+      "codetrace",
+      "page-notes",
+      "ctl2",
+      "codexquota"
+    ],
+    "screenshot": "assets/portfolio/blueprint.webp",
+    "artwork": "assets/projects/blueprint.svg",
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/BluePrint",
+      "https://github.com/lcherone/BluePrint/blob/main/README.md",
+      "https://github.com/lcherone/BluePrint/blob/main/Package.swift",
+      "https://github.com/lcherone/BluePrint/blob/main/docs/getting-started.md",
+      "https://github.com/lcherone/BluePrint/blob/main/docs/screenshots/fieldnote-workspace-designs-final-20261223.jpg",
+      "https://github.com/lcherone/BluePrint/blob/main/docs/screenshots/fieldnote-workspace-planning-20261223.jpg",
+      "https://github.com/lcherone/BluePrint/blob/main/docs/assets/demos/fieldnote-tour.gif"
+    ],
+    "createdAt": "2026-12-28T13:50:23Z",
+    "pushedAt": "2026-12-30T10:32:49Z",
+    "latestRelease": null,
+    "selection": "featured",
+    "language": "Swift",
+    "branding": "Existing Blueprint identity and Fieldnote demonstration with portfolio LC framing",
+    "screenshotSources": [
+      "https://github.com/lcherone/BluePrint/blob/main/docs/screenshots/fieldnote-workspace-designs-final-20261223.jpg",
+      "https://github.com/lcherone/BluePrint/blob/main/docs/screenshots/fieldnote-workspace-planning-20261223.jpg",
+      "https://github.com/lcherone/BluePrint/blob/main/docs/assets/demos/fieldnote-tour.gif"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Distinctive workflow integration",
+    "visualPotential": "High",
+    "demonstration": "Public Fieldnote screenshots and animated documented walkthrough.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    },
+    "screenshotCaption": "Actual Fieldnote sample project showing planning and two design concepts side by side in Blueprint."
+  },
+  {
+    "id": "codetrace",
+    "name": "Trace",
+    "repo": "https://github.com/lcherone/CodeTrace",
+    "category": "Developer tooling",
+    "summary": "Follow PHP behaviour across code, packages and time.",
+    "description": "A Visual Studio Code extension and local browser companion that maps PHP symbol relationships across Composer projects and Git revisions. Each connection carries evidence, revision and confidence, exposing the uncertain paths that dynamic dispatch creates.",
+    "motivation": "Make it easier to understand how a change might propagate through a large codebase and package ecosystem.",
+    "technologies": [
+      "TypeScript",
+      "PHP",
+      "Node.js",
+      "Composer",
+      "Git"
+    ],
+    "platforms": [
+      "Visual Studio Code",
+      "Web",
+      "Local service"
+    ],
+    "status": "Active",
+    "features": [
+      "Editor-linked relationship graph",
+      "Callers, inheritance and package consumers",
+      "Git-based historical graph comparison",
+      "Evidence source and confidence inspector"
+    ],
+    "highlights": [
+      "PHP parser and graph visualisation in a TypeScript companion",
+      "Bounded indexing over read-only worktrees",
+      "Explicit uncertainty in dynamic behaviour"
+    ],
+    "architecture": "The TypeScript workspace separates extension, local companion and shared contracts. The companion uses parsed PHP, Composer metadata and Git history to construct evidence-qualified relationships.",
+    "related": [
+      "blueprint",
+      "verifact",
+      "scout",
+      "cloud-developer"
+    ],
+    "screenshot": "assets/portfolio/trace-light.webp",
+    "artwork": "assets/projects/codetrace.svg",
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/CodeTrace",
+      "https://github.com/lcherone/CodeTrace/blob/master/README.md",
+      "https://github.com/lcherone/CodeTrace/blob/master/package.json",
+      "https://github.com/lcherone/CodeTrace/blob/master/packages/companion/package.json",
+      "https://github.com/lcherone/CodeTrace/blob/master/docs/assets/readme/trace-overview-light.png",
+      "https://github.com/lcherone/CodeTrace/blob/master/docs/assets/readme/trace-overview-dark.png",
+      "https://github.com/lcherone/CodeTrace/blob/master/docs/assets/readme/trace-historical-comparison.png"
+    ],
+    "createdAt": "2026-11-01T01:33:29Z",
+    "pushedAt": "2026-11-01T14:26:39Z",
+    "latestRelease": null,
+    "selection": "featured",
+    "language": "TypeScript",
+    "branding": "Existing Trace identity and fixture relationship diagrams",
+    "screenshotSources": [
+      "https://github.com/lcherone/CodeTrace/blob/master/docs/assets/readme/trace-overview-light.png",
+      "https://github.com/lcherone/CodeTrace/blob/master/docs/assets/readme/trace-overview-dark.png",
+      "https://github.com/lcherone/CodeTrace/blob/master/docs/assets/readme/trace-historical-comparison.png"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Evidence-centred code archaeology",
+    "visualPotential": "High",
+    "demonstration": "Fixture-backed graphs show where code comes from and what it affects.",
+    "screenshotLight": "assets/portfolio/trace-light.webp",
+    "screenshotDark": "assets/portfolio/trace-dark.webp",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 2,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    },
+    "screenshotCaption": "Fixture-backed Trace graph mapping a PHP method, source evidence and history."
+  },
+  {
+    "id": "dropboxmate",
+    "name": "DropBoxMate",
+    "repo": "https://github.com/lcherone/DropBoxMate",
+    "category": "Native apps",
+    "summary": "Manage backups, synchronisation and archives through a Mac Dropbox folder.",
+    "description": "A Mac application for assigning explicit storage policies to existing files and folders. Keep active paths available, review collisions in two-way sync and archive completed work after the expected copy has been verified.",
+    "motivation": "Make everyday storage management understandable and deliberate without requiring scripts for common tasks.",
+    "technologies": [
+      "Rust",
+      "Swift",
+      "SQLite",
+      "macOS"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "status": "Active",
+    "features": [
+      "One-way backups and two-way synchronisation",
+      "Linked storage and cloud archives",
+      "Source checks and conflict review",
+      "Operation queue, activity history and restores"
+    ],
+    "highlights": [
+      "Rust service and command-line binaries with filesystem watching, hashing and SQLite",
+      "Native Mac application and local Dropbox integration",
+      "Explicit verification before archive-related reclamation"
+    ],
+    "architecture": "A native Swift interface works with a Rust service and CLI. The Rust manifest shows BLAKE3 hashing, filesystem notifications, bundled SQLite and structured serialisation. Dropbox handles cloud transfer via its desktop app.",
+    "related": [
+      "codexquota",
+      "harvest-time-companion",
+      "lxd-ui"
+    ],
+    "screenshot": "assets/portfolio/dropboxmate.webp",
+    "artwork": "assets/projects/dropboxmate.svg",
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/DropBoxMate",
+      "https://github.com/lcherone/DropBoxMate/blob/main/README.md",
+      "https://github.com/lcherone/DropBoxMate/blob/main/Cargo.toml",
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/DEVELOPMENT.md",
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/assets/screenshots/managed-storage.webp",
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/assets/screenshots/source-check.webp",
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/assets/screenshots/backup-activity.webp",
+      "https://github.com/lcherone/DropBoxMate/releases/tag/v0.4.2"
+    ],
+    "createdAt": "2026-12-11T18:42:50Z",
+    "pushedAt": "2026-12-12T13:31:32Z",
+    "latestRelease": {
+      "tag": "v0.4.2",
+      "name": "DropBoxMate 0.4.2",
+      "url": "https://github.com/lcherone/DropBoxMate/releases/tag/v0.4.2",
+      "publishedAt": "2026-12-12T13:36:58Z",
+      "assets": [
+        {
+          "name": "DropBoxMate-0.4.2-macos-arm64.dmg",
+          "url": "https://github.com/lcherone/DropBoxMate/releases/download/v0.4.2/DropBoxMate-0.4.2-macos-arm64.dmg"
+        }
+      ]
+    },
+    "selection": "featured",
+    "language": "Rust",
+    "branding": "Existing DropboxMate branding with themed storage showcase",
+    "screenshotSources": [
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/assets/screenshots/managed-storage.webp",
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/assets/screenshots/source-check.webp",
+      "https://github.com/lcherone/DropBoxMate/blob/main/docs/assets/screenshots/backup-activity.webp"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Practical managed-storage workflow",
+    "visualPotential": "High",
+    "demonstration": "Release downloads and documented backup walkthrough.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 2,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    },
+    "screenshotCaption": "Documentation sample managed folders showing backup and archive policies."
+  },
+  {
+    "id": "ctl2",
+    "name": "CTL2",
+    "repo": "https://github.com/lcherone/ctl2",
+    "category": "Intelligent systems",
+    "summary": "Deterministic, reversible handovers for structured agent work.",
+    "description": "A deliberately narrow TypeScript codec for compact, canonical representations of validated tasks. Exact fields, escaping, token ordering and decoder limits make a handover inspectable and round-trip reproducible.",
+    "motivation": "Preserve the precise task contract as work is previewed, stored, transported or handed between agents and other workers.",
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Zod",
+      "Serialization"
+    ],
+    "platforms": [
+      "Node.js",
+      "Web"
+    ],
+    "status": "Active",
+    "features": [
+      "Canonical and lossless encoding",
+      "Strict malformed-input rejection",
+      "Unicode support and decoder bounds",
+      "Browser-compatible interactive playground"
+    ],
+    "highlights": [
+      "Explicit versioned wire format and compatibility with CTL1",
+      "Validated task schema and deterministic dictionary selection",
+      "Browser and Node-compatible module formats"
+    ],
+    "architecture": "Contract validation and a compact codec share one TypeScript package. The canonical representation has a fixed field order, strict token rules and bounded parser resources.",
+    "related": [
+      "blueprint",
+      "page-notes",
+      "scout",
+      "mesh-json-network"
+    ],
+    "screenshot": null,
+    "artwork": "assets/projects/ctl2.svg",
+    "demo": "https://lcherone.github.io/ctl2/",
+    "evidence": [
+      "https://github.com/lcherone/ctl2",
+      "https://github.com/lcherone/ctl2/blob/main/README.md",
+      "https://github.com/lcherone/ctl2/blob/main/package.json",
+      "https://github.com/lcherone/ctl2/blob/main/src/index.ts",
+      "https://github.com/lcherone/ctl2/releases/tag/v0.3.0",
+      "https://lcherone.github.io/ctl2/"
+    ],
+    "createdAt": "2026-10-17T20:46:30Z",
+    "pushedAt": "2026-12-28T04:37:21Z",
+    "latestRelease": {
+      "tag": "v0.3.0",
+      "name": "CTL2 v0.3.0",
+      "url": "https://github.com/lcherone/ctl2/releases/tag/v0.3.0",
+      "publishedAt": "2026-10-17T21:37:16Z",
+      "assets": []
+    },
+    "selection": "featured",
+    "language": "TypeScript",
+    "branding": "Existing CTL2 playground and original portfolio encode/decode graphic",
+    "screenshotSources": [],
+    "technicalComplexity": "High",
+    "originality": "Narrow deterministic task format",
+    "visualPotential": "High",
+    "demonstration": "Interactively encode and decode a task in the public playground.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "codexquota",
+    "name": "Codex Quota",
+    "repo": "https://github.com/lcherone/CodexQuota",
+    "category": "Native apps",
+    "summary": "Make Codex allowance visible in a small Mac menu-bar panel.",
+    "description": "A native panel for account usage, daily pacing and weekly allowance, with historical views. It relates a day’s usage to the weekly window and supports separate personal and work accounts.",
+    "motivation": "Give the user enough context to pace usage through the week and identify changing allowance patterns.",
+    "technologies": [
+      "Swift",
+      "SwiftUI",
+      "macOS",
+      "Codex"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "status": "Active",
+    "features": [
+      "Day and weekly budget views",
+      "Multi-account overview",
+      "Token usage history and charts",
+      "Calendar-aware pacing guidance"
+    ],
+    "highlights": [
+      "Separate package targets for core, model and app",
+      "Offline sample-data screenshots and mock-backed checks",
+      "History and pacing models represented in a native interface"
+    ],
+    "architecture": "A Swift package separates the application, core and model from isolated checks. The menu-bar UI consumes the resulting usage and account state.",
+    "related": [
+      "blueprint",
+      "dropboxmate",
+      "harvest-time-companion"
+    ],
+    "screenshot": "assets/portfolio/codexquota.webp",
+    "artwork": "assets/projects/codexquota.svg",
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/CodexQuota",
+      "https://github.com/lcherone/CodexQuota/blob/main/README.md",
+      "https://github.com/lcherone/CodexQuota/blob/main/Package.swift",
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/FEATURES.md",
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/assets/screenshots/overview-light.png",
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/assets/screenshots/usage-light.png",
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/assets/demos/product-tour.gif"
+    ],
+    "createdAt": "2026-11-25T00:44:07Z",
+    "pushedAt": "2026-12-11T08:50:43Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "Swift",
+    "branding": "Existing Quota mark and menu-bar interface",
+    "screenshotSources": [
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/assets/screenshots/overview-light.png",
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/assets/screenshots/usage-light.png",
+      "https://github.com/lcherone/CodexQuota/blob/main/docs/assets/demos/product-tour.gif"
+    ],
+    "technicalComplexity": "Moderate",
+    "originality": "Specific, thoughtful usage visualisation",
+    "visualPotential": "High",
+    "demonstration": "Documented offline sample-data product tour.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 2,
+      "engineeringComplexity": 2,
+      "recurringInterest": 3,
+      "capabilityDiversity": 2
+    },
+    "screenshotCaption": "Offline sample-data menu-bar overview with day and weekly usage."
+  },
+  {
+    "id": "pip",
+    "name": "Pip",
+    "repo": "https://github.com/lcherone/Pip",
+    "category": "Experiments",
+    "summary": "A little animated desktop companion for the Mac.",
+    "description": "A procedural golden puppy that trots around the desktop, notices visible windows and develops little local habits. Animation, desktop geometry and optional conversation combine in a whimsical software experiment.",
+    "motivation": "Explore whether a desktop companion can feel alive through movement, reactions and small routines instead of static sprites.",
+    "technologies": [
+      "TypeScript",
+      "Electron",
+      "Canvas",
+      "Swift"
+    ],
+    "platforms": [
+      "macOS"
+    ],
+    "status": "Experimental",
+    "features": [
+      "Procedural motion and layered animation",
+      "Window-aware movement and perching",
+      "Local behavioural state and activity reactions",
+      "Optional Codex-assisted interaction and animation playground"
+    ],
+    "highlights": [
+      "Numeric character rig, spring animation and many poses",
+      "Swift helper supplies desktop geometry",
+      "Electron renderer composes procedurally drawn frames"
+    ],
+    "architecture": "The procedural character rig and behaviour engine run in an Electron application. A native Swift helper contributes macOS window information and the optional agent connection remains a separate feature.",
+    "related": [
+      "codexquota",
+      "blueprint",
+      "p2p-chat"
+    ],
+    "screenshot": null,
+    "artwork": "assets/projects/pip.svg",
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/Pip",
+      "https://github.com/lcherone/Pip/blob/master/README.md",
+      "https://github.com/lcherone/Pip/blob/master/package.json",
+      "https://github.com/lcherone/Pip/blob/master/docs/ARCHITECTURE.md",
+      "https://github.com/lcherone/Pip/blob/master/docs/brand/pip-banner.svg"
+    ],
+    "createdAt": "2026-11-07T22:00:59Z",
+    "pushedAt": "2026-11-07T23:09:19Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "TypeScript",
+    "branding": "Original Pip character illustration and playful product brand",
+    "screenshotSources": [
+      "https://github.com/lcherone/Pip/blob/master/docs/brand/pip-banner.svg"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Playful character and desktop interaction",
+    "visualPotential": "High",
+    "demonstration": "Source checkout includes a rehearsal playground for animation clips.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 2,
+      "visualPotential": 3,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "verifact",
+    "name": "Verifact",
+    "repo": "https://github.com/lcherone/Verifact",
+    "category": "Developer tooling",
+    "summary": "A native experimental workspace for discovering tests and exploring sites.",
+    "description": "A Rust desktop workspace built around local project cataloguing, test-file discovery and an embedded Chromium browser. It currently provides file candidates and project history, alongside a headless command-line tool, while wider test execution remains in development.",
+    "motivation": "Explore a unified way to understand software verification across browsers and local test files.",
+    "technologies": [
+      "Rust",
+      "GPUI",
+      "Playwright",
+      "Chromium",
+      "SQLite"
+    ],
+    "platforms": [
+      "macOS",
+      "Command line"
+    ],
+    "status": "Experimental",
+    "features": [
+      "Passive PHP and Node test discovery",
+      "Persisted project catalogue and scan history",
+      "Embedded Chromium controlled by Playwright",
+      "Shared headless command-line interface"
+    ],
+    "highlights": [
+      "Rust workspace separates core and CLI",
+      "Native GPUI application integrates Chromium Embedded Framework",
+      "Passive discovery records candidate files and configuration paths"
+    ],
+    "architecture": "A Rust workspace links a shared core and CLI to a GPUI native shell with embedded Chromium. The core persists catalogue data and supports test-file discovery.",
+    "related": [
+      "codetrace",
+      "page-notes",
+      "blueprint"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/Verifact",
+      "https://github.com/lcherone/Verifact/blob/main/README.md",
+      "https://github.com/lcherone/Verifact/blob/main/Cargo.toml",
+      "https://github.com/lcherone/Verifact/blob/main/DESIGN_SYSTEM.md",
+      "https://github.com/lcherone/Verifact/blob/main/SHOWCASE.md"
+    ],
+    "createdAt": "2026-11-21T16:17:39Z",
+    "pushedAt": "2026-11-21T17:31:21Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "Rust",
+    "branding": "Existing Precision native design system",
+    "screenshotSources": [],
+    "technicalComplexity": "High",
+    "originality": "Native verification workspace experiment",
+    "visualPotential": "High",
+    "demonstration": "The documentation includes a component gallery and browser fixture. Broader test execution remains planned.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 2,
+      "visualPotential": 2,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "page-notes",
+    "name": "Page Notes",
+    "repo": "https://github.com/lcherone/Page-Notes",
+    "category": "Developer tooling",
+    "summary": "Turn visual feedback into immutable, inspectable evidence packages.",
+    "description": "A local-first Chrome extension for annotating a real web page, recording its context and publishing a revision that can be handed to a coding agent. The same evidence supports follow-up verification.",
+    "motivation": "Keep screenshot, selection, instructions and revisions attached to a visual request as it moves through implementation.",
+    "technologies": [
+      "TypeScript",
+      "Chrome extension",
+      "Node.js",
+      "Model Context Protocol",
+      "SQLite"
+    ],
+    "platforms": [
+      "Browser extension",
+      "Local service"
+    ],
+    "status": "Active",
+    "features": [
+      "Draw or select a target on a live page",
+      "Record references and acceptance criteria",
+      "Publish immutable, checksum-backed handoff packages",
+      "Local companion and agent tool retrieval"
+    ],
+    "highlights": [
+      "Versioned evidence package rather than unstructured screenshots",
+      "Browser extension and companion share local data contracts",
+      "Offline retry and human verification workflow"
+    ],
+    "architecture": "The TypeScript workspace includes a Chrome Manifest V3 extension, local companion and agent tools. Publication uses versioned packages and checksums to preserve the exact feedback evidence.",
+    "related": [
+      "blueprint",
+      "ctl2",
+      "verifact",
+      "codetrace"
+    ],
+    "screenshot": "assets/portfolio/page-notes.webp",
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/Page-Notes",
+      "https://github.com/lcherone/Page-Notes/blob/master/README.md",
+      "https://github.com/lcherone/Page-Notes/blob/master/package.json",
+      "https://github.com/lcherone/Page-Notes/blob/master/design/page-notes-panel-implementation.png",
+      "https://github.com/lcherone/Page-Notes/blob/master/design/handoff-package-implementation.png"
+    ],
+    "createdAt": "2026-10-04T15:14:37Z",
+    "pushedAt": "2026-10-04T17:42:42Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "TypeScript",
+    "branding": "Existing Page Notes logo and visual feedback workflow",
+    "screenshotSources": [
+      "https://github.com/lcherone/Page-Notes/blob/master/design/page-notes-panel-implementation.png",
+      "https://github.com/lcherone/Page-Notes/blob/master/design/handoff-package-implementation.png"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Evidence-preserving visual handoffs",
+    "visualPotential": "High",
+    "demonstration": "Documented browser fixture and implementation screenshots.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    },
+    "screenshotCaption": "Local fixture annotation editor for aligning a sample checkout button."
+  },
+  {
+    "id": "scout",
+    "name": "Scout",
+    "repo": "https://github.com/lcherone/Scout",
+    "category": "Intelligent systems",
+    "summary": "A local context router for development questions and work.",
+    "description": "A private development assistant that resolves a question into ordered intents, gathers relevant ticket and repository context, and stores durable knowledge for later use. Its answer can keep the evidence visible.",
+    "motivation": "Reduce repeated context gathering and give development questions a traceable foundation.",
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "SQLite",
+      "Express",
+      "Model Context Protocol"
+    ],
+    "platforms": [
+      "Web",
+      "Local service"
+    ],
+    "status": "Active",
+    "features": [
+      "Multi-intent planning and source gathering",
+      "Local knowledge graph and full-record search",
+      "Context-aware follow-up and saved history",
+      "Model Context Protocol connection to agent tools"
+    ],
+    "highlights": [
+      "Local SQLite knowledge model and deterministic routing",
+      "Optional Jira and GitHub integrations",
+      "Rule-driven orchestration backed by documented mock examples"
+    ],
+    "architecture": "A TypeScript local service uses Express, SQLite and shared intent/routing logic. The Model Context Protocol endpoint exposes contextual tools to a compatible agent.",
+    "related": [
+      "ctl2",
+      "codetrace",
+      "page-notes",
+      "harvest-time-companion"
+    ],
+    "screenshot": "assets/portfolio/scout.webp",
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/Scout",
+      "https://github.com/lcherone/Scout/blob/master/README.md",
+      "https://github.com/lcherone/Scout/blob/master/package.json",
+      "https://github.com/lcherone/Scout/blob/master/docs/images/scout-result.jpg",
+      "https://github.com/lcherone/Scout/blob/master/docs/images/scout-home.jpg"
+    ],
+    "createdAt": "2026-08-31T00:57:48Z",
+    "pushedAt": "2026-08-31T16:33:01Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "TypeScript",
+    "branding": "Existing Scout identity and local workspace interface",
+    "screenshotSources": [
+      "https://github.com/lcherone/Scout/blob/master/docs/images/scout-result.jpg",
+      "https://github.com/lcherone/Scout/blob/master/docs/images/scout-home.jpg"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Developer-specific context routing",
+    "visualPotential": "High",
+    "demonstration": "Synthetic multi-intent example in public documentation.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 2,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    },
+    "screenshotCaption": "Synthetic development request demonstrating a resolved three-operation plan."
+  },
+  {
+    "id": "mesh-json-network",
+    "name": "Mesh Observatory",
+    "repo": "https://github.com/lcherone/mesh-json-network",
+    "category": "Intelligent systems",
+    "summary": "Explore encrypted, brokered exchange of structured data.",
+    "description": "A TypeScript prototype for separately operated nodes to exchange canonical JSON through a broker. The control plane operates on metadata, while encrypted payloads are relayed between nodes. A bundled observatory visualises the test network.",
+    "motivation": "Explore how distributed systems can share structured resources while limiting what a central relay can read.",
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Cryptography",
+      "Docker"
+    ],
+    "platforms": [
+      "Web",
+      "Local service",
+      "Command line"
+    ],
+    "status": "Experimental",
+    "features": [
+      "Canonical resource manifests and signed transfers",
+      "Encrypted payload relay with local node keys",
+      "Permissions and audit metadata",
+      "Network topology and delivery observatory"
+    ],
+    "highlights": [
+      "Control messages and payload ciphertext have separate roles",
+      "Documented threat model and known limitations",
+      "Six-node local laboratory with operational dashboard"
+    ],
+    "architecture": "Nodes retain private keys and resource content. A PostgreSQL-backed broker stores network metadata and routes encrypted data to destinations. The observatory operates on control-plane information.",
+    "related": [
+      "ctl2",
+      "scout",
+      "php-tcp-socket-client-server"
+    ],
+    "screenshot": "assets/portfolio/mesh-json-network.webp",
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/mesh-json-network",
+      "https://github.com/lcherone/mesh-json-network/blob/main/README.md",
+      "https://github.com/lcherone/mesh-json-network/blob/main/package.json",
+      "https://github.com/lcherone/mesh-json-network/blob/main/docs/threat-model.md",
+      "https://github.com/lcherone/mesh-json-network/blob/main/docs/assets/screenshots/mesh-observatory-dashboard.png",
+      "https://github.com/lcherone/mesh-json-network/blob/main/docs/assets/mesh-architecture.svg"
+    ],
+    "createdAt": "2026-08-14T22:23:38Z",
+    "pushedAt": "2026-08-14T22:45:27Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "TypeScript",
+    "branding": "Existing Mesh Observatory identity and documented topology graphics",
+    "screenshotSources": [
+      "https://github.com/lcherone/mesh-json-network/blob/main/docs/assets/screenshots/mesh-observatory-dashboard.png",
+      "https://github.com/lcherone/mesh-json-network/blob/main/docs/assets/mesh-architecture.svg"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Privacy-oriented brokered network prototype",
+    "visualPotential": "High",
+    "demonstration": "Public instructions for running a six-node local test network.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 3,
+      "practicalUsefulness": 2,
+      "visualPotential": 3,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    },
+    "screenshotCaption": "Local six-node test network showing topology and completed encrypted transfers."
+  },
+  {
+    "id": "harvest-time-companion",
+    "name": "HarvestTime Companion",
+    "repo": "https://github.com/lcherone/harvest-time-companion",
+    "category": "Automation",
+    "summary": "A local companion that makes time tracking reviewable.",
+    "description": "A Node.js background service for browser-assisted time entry suggestions and timer reconciliation with Harvest. A companion manager supports configuration, history and health, with optional Jira enrichment.",
+    "motivation": "Translate fragmented browser context into understandable suggestions while keeping user review central.",
+    "technologies": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "Chrome extension"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux",
+      "Local service"
+    ],
+    "status": "Active",
+    "features": [
+      "Reviewable daily suggestions",
+      "Durable local state",
+      "Harvest timer reconciliation",
+      "Optional Jira detail and browser side-panel integration"
+    ],
+    "highlights": [
+      "Local API isolates long-lived credentials from browser storage",
+      "Lightweight Node service with shared contracts",
+      "Mock-backed setup and workday workflows"
+    ],
+    "architecture": "A small local Node.js service supplies the API, persistent state and integrations used by a browser side panel. The repository is organised around API and shared workspaces.",
+    "related": [
+      "scout",
+      "page-notes",
+      "codexquota"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/harvest-time-companion",
+      "https://github.com/lcherone/harvest-time-companion/blob/master/README.md",
+      "https://github.com/lcherone/harvest-time-companion/blob/master/package.json",
+      "https://github.com/lcherone/harvest-time-companion/blob/master/screenshots/app-overview.png",
+      "https://github.com/lcherone/harvest-time-companion/blob/master/screenshots/daily-review.png",
+      "https://github.com/lcherone/harvest-time-companion/releases/tag/v0.1.6"
+    ],
+    "createdAt": "2026-07-09T21:28:54Z",
+    "pushedAt": "2026-07-15T21:48:04Z",
+    "latestRelease": {
+      "tag": "v0.1.6",
+      "name": "HarvestTime Companion v0.1.6",
+      "url": "https://github.com/lcherone/harvest-time-companion/releases/tag/v0.1.6",
+      "publishedAt": "2026-07-15T21:48:05Z",
+      "assets": []
+    },
+    "selection": "collection",
+    "language": "JavaScript",
+    "branding": "Existing HarvestTime product documentation and screenshots",
+    "screenshotSources": [
+      "https://github.com/lcherone/harvest-time-companion/blob/master/screenshots/app-overview.png",
+      "https://github.com/lcherone/harvest-time-companion/blob/master/screenshots/daily-review.png"
+    ],
+    "technicalComplexity": "High",
+    "originality": "Review-centred local workflow automation",
+    "visualPotential": "High",
+    "demonstration": "Public documentation includes mock mode and side-panel examples.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 3,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 2,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "php-petname",
+    "name": "PHP Petname",
+    "repo": "https://github.com/lcherone/php-petname",
+    "category": "Web engineering",
+    "summary": "Generate memorable names from ordinary words.",
+    "description": "A PHP utility for combining adverbs, adjectives and animal names into memorable random identifiers. It supports varying word counts and separators. The same idea was later carried to Node.js.",
+    "motivation": "Offer readable, human-friendly generated identifiers for places where opaque random strings are unnecessarily difficult to remember.",
+    "technologies": [
+      "PHP",
+      "Composer"
+    ],
+    "platforms": [
+      "PHP library"
+    ],
+    "status": "Active",
+    "features": [
+      "Variable word count",
+      "Custom separators",
+      "Static API",
+      "Composer distribution"
+    ],
+    "highlights": [
+      "Portable, narrowly scoped API",
+      "Public PHP 8 compatibility release",
+      "Documented upstream lineage to golang-petname"
+    ],
+    "architecture": "A small PHP class exposes random word-list combinations and is packaged for Composer.",
+    "related": [
+      "node-petname",
+      "node-postcodes-io"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/php-petname",
+      "https://github.com/lcherone/php-petname/blob/master/README.md",
+      "https://github.com/lcherone/php-petname/blob/master/composer.json",
+      "https://github.com/lcherone/php-petname/releases/tag/v1.1.0"
+    ],
+    "createdAt": "2017-07-01T21:28:44Z",
+    "pushedAt": "2026-12-02T12:39:11Z",
+    "latestRelease": {
+      "tag": "v1.1.0",
+      "name": "v1.1.0 - Compatibility with php 8.0",
+      "url": "https://github.com/lcherone/php-petname/releases/tag/v1.1.0",
+      "publishedAt": "2026-12-02T12:39:12Z",
+      "assets": []
+    },
+    "selection": "collection",
+    "language": "PHP",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Useful language port",
+    "visualPotential": "Limited",
+    "demonstration": "A possible browser simulation could illustrate the naming pattern in the published package.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 2,
+      "practicalUsefulness": 3,
+      "visualPotential": 1,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "lxd-ui",
+    "name": "LXD-UI",
+    "repo": "https://github.com/lcherone/LXD-UI",
+    "category": "Native apps",
+    "summary": "A Linux desktop interface for containers and images.",
+    "description": "An Electron and Vue graphical interface for a local LXD server, with container lifecycle controls, image management, snapshots, in-app terminal access and deployment scripts. It represents an earlier exploration of making system tools approachable.",
+    "motivation": "Present container operations through an accessible visual workflow for Linux desktop users.",
+    "technologies": [
+      "Vue",
+      "Electron",
+      "JavaScript",
+      "LXD",
+      "xterm.js"
+    ],
+    "platforms": [
+      "Linux"
+    ],
+    "status": "Older",
+    "features": [
+      "Create and manage containers",
+      "Manage images and snapshots",
+      "In-app terminal sessions",
+      "Deployment shell scripts and service discovery"
+    ],
+    "highlights": [
+      "Electron-Vue desktop application",
+      "Node.js-powered integration with LXD",
+      "Published self-contained AppImage release"
+    ],
+    "architecture": "An Electron-Vue application wraps local LXD operations and exposes interactive terminal access.",
+    "related": [
+      "lxc-query",
+      "snappi",
+      "dropboxmate"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/LXD-UI",
+      "https://github.com/lcherone/LXD-UI/blob/master/README.md",
+      "https://github.com/lcherone/LXD-UI/blob/master/package.json",
+      "https://i.imgur.com/Yr0WaCy.gif",
+      "https://github.com/lcherone/LXD-UI/releases/tag/1.0.0"
+    ],
+    "createdAt": "2018-02-13T11:05:25Z",
+    "pushedAt": "2022-06-16T23:46:56Z",
+    "latestRelease": {
+      "tag": "1.0.0",
+      "name": "1.0.0",
+      "url": "https://github.com/lcherone/LXD-UI/releases/tag/1.0.0",
+      "publishedAt": "2018-05-18T15:54:51Z",
+      "assets": [
+        {
+          "name": "LXDui-1.0.0-x86_64.AppImage",
+          "url": "https://github.com/lcherone/LXD-UI/releases/download/1.0.0/LXDui-1.0.0-x86_64.AppImage"
+        }
+      ]
+    },
+    "selection": "collection",
+    "language": "Vue",
+    "branding": "Repository identity",
+    "screenshotSources": [
+      "https://i.imgur.com/Yr0WaCy.gif"
+    ],
+    "technicalComplexity": "Moderate",
+    "originality": "Earlier systems tooling",
+    "visualPotential": "High",
+    "demonstration": "Historical screenshots and a Linux AppImage release are available. Current runtime compatibility is unverified.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 2,
+      "practicalUsefulness": 3,
+      "visualPotential": 3,
+      "creativity": 2,
+      "engineeringComplexity": 2,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "lxc-query",
+    "name": "LXC Query",
+    "repo": "https://github.com/lcherone/lxc-query",
+    "category": "Developer tooling",
+    "summary": "A Node.js client built around the local LXD command.",
+    "description": "A JavaScript helper that wraps the local `lxc query` command so a Node process can manage local or remote LXD servers using REST-style operations. The README also documents endpoint-specific helpers.",
+    "motivation": "Make LXD operations available through a compact JavaScript interface without duplicating the installed client.",
+    "technologies": [
+      "JavaScript",
+      "Node.js",
+      "LXD"
+    ],
+    "platforms": [
+      "Node.js",
+      "Linux"
+    ],
+    "status": "Older",
+    "features": [
+      "Single query method",
+      "Local and remote endpoints",
+      "Convenience methods",
+      "Optional result mutation"
+    ],
+    "highlights": [
+      "Thin wrapper around an existing native command",
+      "Uniform promise-style access to endpoint operations"
+    ],
+    "architecture": "The Node utility invokes the installed LXD command and returns structured responses.",
+    "related": [
+      "lxd-ui",
+      "snappi"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/lxc-query",
+      "https://github.com/lcherone/lxc-query/blob/master/README.md",
+      "https://github.com/lcherone/lxc-query/blob/master/package.json"
+    ],
+    "createdAt": "2018-04-07T19:01:18Z",
+    "pushedAt": "2020-06-22T16:27:48Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "JavaScript",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Practical command wrapper",
+    "visualPotential": "Limited",
+    "demonstration": "Documented endpoint examples.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 2,
+      "practicalUsefulness": 3,
+      "visualPotential": 1,
+      "creativity": 1,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "php-mysql-devcontainer",
+    "name": "PHP & MySQL Devcontainer",
+    "repo": "https://github.com/lcherone/php-mysql-devcontainer",
+    "category": "Developer tooling",
+    "summary": "A small reproducible PHP development environment.",
+    "description": "An example Visual Studio Code development container setup with PHP, Apache, MariaDB and Adminer, showing how a web workspace can come up alongside its database services. The documented runtime versions are historical.",
+    "motivation": "Reduce local environment setup time by keeping a simple web stack reproducible in container configuration.",
+    "technologies": [
+      "Docker",
+      "PHP",
+      "Apache",
+      "MariaDB",
+      "Adminer",
+      "Bash"
+    ],
+    "platforms": [
+      "Containers",
+      "Visual Studio Code"
+    ],
+    "status": "Older",
+    "features": [
+      "Three-container development stack",
+      "Example PHP endpoint",
+      "Database administration interface",
+      "Editor workspace configuration"
+    ],
+    "highlights": [
+      "Infrastructure represented as checked-in configuration",
+      "Application and database services run separately"
+    ],
+    "architecture": "The devcontainer configuration starts an application workspace, MariaDB and Adminer for a local development example.",
+    "related": [
+      "cloud-developer",
+      "lxd-ui"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/php-mysql-devcontainer",
+      "https://github.com/lcherone/php-mysql-devcontainer/blob/master/README.md"
+    ],
+    "createdAt": "2020-11-29T15:56:58Z",
+    "pushedAt": "2025-03-19T09:04:24Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "Shell",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Reusable development setup",
+    "visualPotential": "Limited",
+    "demonstration": "The repository documents setup. Review the software versions before current use.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 1,
+      "practicalUsefulness": 2,
+      "visualPotential": 1,
+      "creativity": 1,
+      "engineeringComplexity": 1,
+      "recurringInterest": 3,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "node-datathistle",
+    "name": "Datathistle Node.js Client",
+    "repo": "https://github.com/lcherone/node-datathistle",
+    "category": "Web engineering",
+    "summary": "A JavaScript wrapper for event and venue data.",
+    "description": "A dependency-free Node.js client for the Data Thistle service, with documented examples for event searching and query parameters.",
+    "motivation": "Make structured event listings easier to consume from a Node.js application.",
+    "technologies": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "platforms": [
+      "Node.js"
+    ],
+    "status": "Older",
+    "features": [
+      "Event and performance queries",
+      "Query string parameters",
+      "Response status and quota handling"
+    ],
+    "highlights": [
+      "Dependency-free package according to public documentation",
+      "Test command and npm distribution instructions"
+    ],
+    "architecture": "The wrapper exposes a JavaScript interface to the external event-data endpoint.",
+    "related": [
+      "node-postcodes-io",
+      "php-petname"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/node-datathistle",
+      "https://github.com/lcherone/node-datathistle/blob/master/README.md",
+      "https://github.com/lcherone/node-datathistle/blob/master/package.json"
+    ],
+    "createdAt": "2022-07-20T12:38:56Z",
+    "pushedAt": "2022-07-20T12:40:22Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "JavaScript",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Practical service integration",
+    "visualPotential": "Limited",
+    "demonstration": "Documented API examples require the service and valid user credentials.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 1,
+      "creativity": 1,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "node-postcodes-io",
+    "name": "Postcodes.io Client",
+    "repo": "https://github.com/lcherone/node-postcodes.io",
+    "category": "Web engineering",
+    "summary": "Postcode lookups and geocoding from JavaScript.",
+    "description": "An easy-to-use Node.js package for the UK postcode service, with lookup, batch and geographic search examples.",
+    "motivation": "Turn common geographic lookups into a small reusable application dependency.",
+    "technologies": [
+      "JavaScript",
+      "Node.js",
+      "Geocoding"
+    ],
+    "platforms": [
+      "Node.js"
+    ],
+    "status": "Older",
+    "features": [
+      "Single and bulk postcode lookup",
+      "Coordinate-based geographic queries",
+      "Field filters and radius options"
+    ],
+    "highlights": [
+      "Documented batch request support",
+      "Small npm package with an explicit service interface"
+    ],
+    "architecture": "A JavaScript wrapper translates method calls into requests to the external Postcodes.io service.",
+    "related": [
+      "node-datathistle",
+      "php-petname"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/node-postcodes.io",
+      "https://github.com/lcherone/node-postcodes.io/blob/master/README.md",
+      "https://github.com/lcherone/node-postcodes.io/blob/master/package.json"
+    ],
+    "createdAt": "2019-04-13T20:01:24Z",
+    "pushedAt": "2021-05-08T18:10:49Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "JavaScript",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Useful service client",
+    "visualPotential": "Limited",
+    "demonstration": "Documented examples use external public geocoding service.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 1,
+      "creativity": 1,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "emoji-parse",
+    "name": "Emoji Parse",
+    "repo": "https://github.com/lcherone/emoji-parse",
+    "category": "Web engineering",
+    "summary": "Turn Unicode emoji source data into structured PHP and SQL.",
+    "description": "A PHP parser for the Unicode Emoji 13.0 test data with hierarchical group and subgroup output, including the sequence, character and description. The repository includes example Array and MySQL outputs.",
+    "motivation": "Make the standard Unicode dataset easier to consume in applications and databases.",
+    "technologies": [
+      "PHP",
+      "Unicode",
+      "MySQL"
+    ],
+    "platforms": [
+      "PHP library",
+      "Command line"
+    ],
+    "status": "Older",
+    "features": [
+      "Group and subgroup hierarchy",
+      "Unicode sequence and qualification status",
+      "PHP arrays and MySQL output"
+    ],
+    "highlights": [
+      "Turns a standards text file into practical structured data",
+      "Keeps sample generated output with the source"
+    ],
+    "architecture": "A PHP parser reads the Unicode data format and builds grouped structured records.",
+    "related": [
+      "php-petname",
+      "node-petname"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/emoji-parse",
+      "https://github.com/lcherone/emoji-parse/blob/master/README.md",
+      "https://github.com/lcherone/emoji-parse/blob/master/parse.php"
+    ],
+    "createdAt": "2017-11-22T09:24:34Z",
+    "pushedAt": "2020-11-24T03:01:31Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "PHP",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Accessible data-format transformation",
+    "visualPotential": "Limited",
+    "demonstration": "Inspect sample outputs from the historical version 13.0.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 1,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "sharp-test",
+    "name": "Sharp Test",
+    "repo": "https://github.com/lcherone/sharp-test",
+    "category": "Experiments",
+    "summary": "Visualise the consequences of image resizing.",
+    "description": "A small web experiment for understanding how images resized with Sharp appear in content layouts such as cards with CSS background cropping.",
+    "motivation": "Compare image processing output before choosing a resize strategy for responsive content.",
+    "technologies": [
+      "HTML",
+      "JavaScript",
+      "Node.js",
+      "Sharp",
+      "Docker"
+    ],
+    "platforms": [
+      "Web",
+      "Node.js"
+    ],
+    "status": "Older",
+    "features": [
+      "Image resize comparison",
+      "Background-cover visualisation",
+      "Docker-friendly local example"
+    ],
+    "highlights": [
+      "Combines server-side resize behaviour with browser presentation",
+      "Public example and demonstration screencast referenced"
+    ],
+    "architecture": "A Node.js image-processing experiment pairs resized outputs with a simple browser-facing preview.",
+    "related": [
+      "page-notes",
+      "pip"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/sharp-test",
+      "https://github.com/lcherone/sharp-test/blob/master/README.md",
+      "https://github.com/lcherone/sharp-test/blob/master/package.json"
+    ],
+    "createdAt": "2019-02-17T10:49:48Z",
+    "pushedAt": "2019-04-22T04:19:49Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "HTML",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Small visual engineering experiment",
+    "visualPotential": "Moderate",
+    "demonstration": "Historical screencast and source example in repository documentation.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 2,
+      "creativity": 3,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "snappi",
+    "name": "Snappi",
+    "repo": "https://github.com/lcherone/Snappi",
+    "category": "Native apps",
+    "summary": "An earlier visual software centre for Snap packages.",
+    "description": "An archived Linux desktop experiment for finding, installing and managing Snap packages inside a simple application. Its public README describes the work-in-progress interface and packaging ambitions.",
+    "motivation": "Explore how a familiar software-centre workflow can make command-driven package management easier to browse.",
+    "technologies": [
+      "Vue",
+      "Electron",
+      "JavaScript",
+      "Snap"
+    ],
+    "platforms": [
+      "Linux"
+    ],
+    "status": "Archived",
+    "features": [
+      "Package search",
+      "Install and manage Snap packages",
+      "Desktop software-centre interface"
+    ],
+    "highlights": [
+      "Electron-Vue desktop packaging",
+      "Public documentation explicitly identifies historical work-in-progress status"
+    ],
+    "architecture": "An Electron-Vue interface fronts Snap package-management operations.",
+    "related": [
+      "lxd-ui",
+      "lxc-query",
+      "3v4l-org-desktop"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/Snappi",
+      "https://github.com/lcherone/Snappi/blob/master/README.md",
+      "https://github.com/lcherone/Snappi/blob/master/package.json",
+      "https://i.imgur.com/kWuIxtl.png",
+      "https://i.imgur.com/PQoobPb.png"
+    ],
+    "createdAt": "2018-07-09T19:30:24Z",
+    "pushedAt": "2018-07-11T18:44:22Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "Vue",
+    "branding": "Repository identity",
+    "screenshotSources": [
+      "https://i.imgur.com/kWuIxtl.png",
+      "https://i.imgur.com/PQoobPb.png"
+    ],
+    "technicalComplexity": "Moderate",
+    "originality": "Desktop systems experiment",
+    "visualPotential": "Moderate",
+    "demonstration": "Historical screenshots document the early interface.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 2,
+      "creativity": 2,
+      "engineeringComplexity": 2,
+      "recurringInterest": 3,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "p2p-chat",
+    "name": "Peer-to-peer Chat",
+    "repo": "https://github.com/lcherone/p2p-chat",
+    "category": "Experiments",
+    "summary": "A colourful early peer-to-peer desktop chat experiment.",
+    "description": "A basic Electron-Vue desktop chat experiment using peer-to-peer networking. The repository explicitly describes it as a simple, insecure prototype, so it is best treated as a historical exploration.",
+    "motivation": "Experiment with communication between desktop applications and learn how peer-to-peer interaction could feel.",
+    "technologies": [
+      "JavaScript",
+      "Electron",
+      "Vue",
+      "Peer-to-peer networking"
+    ],
+    "platforms": [
+      "Desktop"
+    ],
+    "status": "Older",
+    "features": [
+      "Basic peer-to-peer messaging",
+      "Electron-Vue interface",
+      "Animated historical screen example"
+    ],
+    "highlights": [
+      "Exploratory desktop network interaction",
+      "Deliberately small scope with documented security limitation"
+    ],
+    "architecture": "An Electron interface hosts a Vue application with peer-to-peer messaging logic.",
+    "related": [
+      "mesh-json-network",
+      "sse-chat-example",
+      "pip"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/p2p-chat",
+      "https://github.com/lcherone/p2p-chat/blob/master/README.md",
+      "https://github.com/lcherone/p2p-chat/blob/master/package.json",
+      "https://i.imgur.com/fR999rP.gif"
+    ],
+    "createdAt": "2018-04-01T10:23:34Z",
+    "pushedAt": "2018-04-27T03:19:33Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "JavaScript",
+    "branding": "Repository identity",
+    "screenshotSources": [
+      "https://i.imgur.com/fR999rP.gif"
+    ],
+    "technicalComplexity": "Focused",
+    "originality": "Creative communication experiment",
+    "visualPotential": "Moderate",
+    "demonstration": "The historical README includes a screen animation and describes this as an unsecured chat experiment.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 1,
+      "practicalUsefulness": 1,
+      "visualPotential": 2,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "cloud-developer",
+    "name": "Cloud Developer",
+    "repo": "https://github.com/lcherone/cloud-developer",
+    "category": "Web engineering",
+    "summary": "A content management system for building a PHP application inside itself.",
+    "description": "An older PHP framework-backed content management system where developers can organise modules, edit PHP pages from the interface, connect shared objects and preview the result. Its central idea is an environment for building directly through the system being built.",
+    "motivation": "Shorten the loop between routing, source editing, reusable application parts and visual feedback.",
+    "technologies": [
+      "PHP",
+      "Fat-Free Framework",
+      "Composer",
+      "MySQL",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "platforms": [
+      "Web",
+      "PHP application"
+    ],
+    "status": "Older",
+    "features": [
+      "Page generation from routes",
+      "PHP, CSS and JavaScript page editing",
+      "Shared modules and objects",
+      "Live preview and templates"
+    ],
+    "highlights": [
+      "Combines content management with an editable application structure",
+      "Fat-Free Framework and Composer integration",
+      "Published historical package release"
+    ],
+    "architecture": "Routes organise modules and pages, while reusable objects and before-load callbacks provide shared behaviour inside the PHP application.",
+    "related": [
+      "blueprint",
+      "codetrace",
+      "php-mysql-devcontainer"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/cloud-developer",
+      "https://github.com/lcherone/cloud-developer/blob/master/README.md",
+      "https://github.com/lcherone/cloud-developer/blob/master/composer.json",
+      "https://github.com/lcherone/cloud-developer/releases/tag/v0.2.8"
+    ],
+    "createdAt": "2017-08-10T03:19:38Z",
+    "pushedAt": "2018-04-21T13:24:10Z",
+    "latestRelease": {
+      "tag": "v0.2.8",
+      "name": "v0.2.8",
+      "url": "https://github.com/lcherone/cloud-developer/releases/tag/v0.2.8",
+      "publishedAt": "2018-03-12T16:12:30Z",
+      "assets": []
+    },
+    "selection": "lab",
+    "language": "PHP",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "High",
+    "originality": "Early in-application development environment",
+    "visualPotential": "High",
+    "demonstration": "The historical README documents the interface. Its old screen recording URL no longer resolves.",
+    "editorialAssessment": {
+      "originality": 3,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 3,
+      "creativity": 3,
+      "engineeringComplexity": 3,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    }
+  },
+  {
+    "id": "3v4l-org-desktop",
+    "name": "3v4l.org Desktop",
+    "repo": "https://github.com/lcherone/3v4l.org-desktop",
+    "category": "Developer tooling",
+    "summary": "Bring a PHP code playground to a desktop window.",
+    "description": "An unofficial work-in-progress Electron-Vue desktop version of the 3v4l.org PHP code evaluation website, illustrating an early interest in small native-feeling development utilities.",
+    "motivation": "Make a frequently used browser developer utility accessible from a dedicated desktop application.",
+    "technologies": [
+      "Vue",
+      "Electron",
+      "JavaScript",
+      "PHP"
+    ],
+    "platforms": [
+      "Desktop"
+    ],
+    "status": "Older",
+    "features": [
+      "Dedicated desktop shell",
+      "Access to the external PHP playground",
+      "Source build workflow"
+    ],
+    "highlights": [
+      "Electron-Vue integration of a web developer utility",
+      "Public README describes work-in-progress status"
+    ],
+    "architecture": "A standalone Electron-Vue application provides a desktop-oriented experience around the existing external service.",
+    "related": [
+      "codetrace",
+      "lxd-ui",
+      "snappi"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/3v4l.org-desktop",
+      "https://github.com/lcherone/3v4l.org-desktop/blob/master/README.md",
+      "https://github.com/lcherone/3v4l.org-desktop/blob/master/package.json",
+      "https://i.imgur.com/EMgQaXi.gif"
+    ],
+    "createdAt": "2018-03-30T09:01:58Z",
+    "pushedAt": "2018-03-30T09:03:13Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "Vue",
+    "branding": "Repository identity",
+    "screenshotSources": [
+      "https://i.imgur.com/EMgQaXi.gif"
+    ],
+    "technicalComplexity": "Focused",
+    "originality": "Small desktop productivity experiment",
+    "visualPotential": "Moderate",
+    "demonstration": "Historical screenshot and public source are available. 3v4l.org is a separate service.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 1,
+      "practicalUsefulness": 2,
+      "visualPotential": 2,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 3,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "sse-chat-example",
+    "name": "Server-Sent Events Chat",
+    "repo": "https://github.com/lcherone/sse-chat-example",
+    "category": "Experiments",
+    "summary": "A small chat example driven by server-side events.",
+    "description": "A simple PHP chat example that explores sending updates from server to browser using Server-Sent Events rather than repeated polling. Its documented stack combines PHP, Vue and a database library.",
+    "motivation": "Learn how a simple browser application can receive updates from a server as events arrive.",
+    "technologies": [
+      "PHP",
+      "JavaScript",
+      "Vue",
+      "Server-Sent Events",
+      "RedBeanPHP"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "status": "Older",
+    "features": [
+      "Server-sent event stream",
+      "Small browser chat interface",
+      "PHP server implementation"
+    ],
+    "highlights": [
+      "Compact event-streaming example",
+      "Composer dependency for PHP data access"
+    ],
+    "architecture": "A PHP application delivers a stream consumed by a Vue browser interface. RedBeanPHP supplies database access.",
+    "related": [
+      "p2p-chat",
+      "mesh-json-network",
+      "php-tcp-socket-client-server"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/sse-chat-example",
+      "https://github.com/lcherone/sse-chat-example/blob/master/README.md",
+      "https://github.com/lcherone/sse-chat-example/blob/master/composer.json",
+      "https://i.imgur.com/gn98Y9D.gif"
+    ],
+    "createdAt": "2018-03-10T02:42:05Z",
+    "pushedAt": "2018-03-10T03:00:07Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": "PHP",
+    "branding": "Repository identity",
+    "screenshotSources": [
+      "https://i.imgur.com/gn98Y9D.gif"
+    ],
+    "technicalComplexity": "Focused",
+    "originality": "Small real-time web experiment",
+    "visualPotential": "Moderate",
+    "demonstration": "Documented historical screen example.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 1,
+      "practicalUsefulness": 2,
+      "visualPotential": 2,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "node-petname",
+    "name": "Node Petname",
+    "repo": "https://github.com/lcherone/node-petname",
+    "category": "Web engineering",
+    "summary": "Human-friendly generated names from a Node.js package.",
+    "description": "A JavaScript port of the PHP Petname utility, with variable word counts and separators for readable animal-themed random names.",
+    "motivation": "Bring the same simple readable-name mechanism to server-side JavaScript.",
+    "technologies": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "platforms": [
+      "Node.js"
+    ],
+    "status": "Older",
+    "features": [
+      "Generate short or longer names",
+      "Choose word separators",
+      "Compact npm package"
+    ],
+    "highlights": [
+      "Explicitly documented relationship to PHP Petname",
+      "Narrow library API and examples"
+    ],
+    "architecture": "A Node.js package combines word lists into human-readable names.",
+    "related": [
+      "php-petname",
+      "node-postcodes-io"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/node-petname",
+      "https://github.com/lcherone/node-petname/blob/master/README.md",
+      "https://github.com/lcherone/node-petname/blob/master/package.json"
+    ],
+    "createdAt": "2018-02-20T21:40:23Z",
+    "pushedAt": "2018-02-21T00:19:43Z",
+    "latestRelease": null,
+    "selection": "collection",
+    "language": "JavaScript",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Cross-language utility port",
+    "visualPotential": "Limited",
+    "demonstration": "Run the documented examples in Node.js.",
+    "editorialAssessment": {
+      "originality": 1,
+      "technicalCraft": 2,
+      "practicalUsefulness": 2,
+      "visualPotential": 1,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "simplepopcdn",
+    "name": "SimplePOPCDN",
+    "repo": "https://github.com/lcherone/SimplePOPCDN",
+    "category": "Web engineering",
+    "summary": "A small PHP origin-pull resource cache.",
+    "description": "An early PHP caching class that fetches resources from an origin and retains them in a local cache. Its documented configuration includes origin location, cache path and expiry.",
+    "motivation": "Explore keeping remote static resources closer to a consuming application for reuse.",
+    "technologies": [
+      "PHP",
+      "HTTP",
+      "Caching"
+    ],
+    "platforms": [
+      "PHP library",
+      "Web"
+    ],
+    "status": "Older",
+    "features": [
+      "Origin-pull resource fetching",
+      "Local cache path",
+      "Parameterized cache expiry",
+      "Standalone or framework integration"
+    ],
+    "highlights": [
+      "Small documented cache interface",
+      "Historical public release dating to 2013"
+    ],
+    "architecture": "A PHP class wraps origin resource requests and applies cache-directory and expiration configuration.",
+    "related": [
+      "cloud-developer",
+      "php-mysql-devcontainer"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/SimplePOPCDN",
+      "https://github.com/lcherone/SimplePOPCDN/blob/master/README.md",
+      "https://github.com/lcherone/SimplePOPCDN/releases/tag/v1.00"
+    ],
+    "createdAt": "2013-06-21T11:51:02Z",
+    "pushedAt": "2017-04-03T10:48:04Z",
+    "latestRelease": {
+      "tag": "v1.00",
+      "name": "SimplePOPCDN v1.00",
+      "url": "https://github.com/lcherone/SimplePOPCDN/releases/tag/v1.00",
+      "publishedAt": "2013-07-19T11:24:58Z",
+      "assets": []
+    },
+    "selection": "collection",
+    "language": "PHP",
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Early practical caching utility",
+    "visualPotential": "Limited",
+    "demonstration": "A historical usage sample is available. Modern security, runtime and cache semantics need review.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 1,
+      "practicalUsefulness": 2,
+      "visualPotential": 1,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 2,
+      "capabilityDiversity": 2
+    }
+  },
+  {
+    "id": "php-tcp-socket-client-server",
+    "name": "PHP Socket Client & Server",
+    "repo": "https://github.com/lcherone/PHP-TCP-Socket-Client-Server",
+    "category": "Experiments",
+    "summary": "An early structured-message networking experiment in PHP.",
+    "description": "A stripped-down PHP TCP socket client and server that exchange JSON packets. The prototype maps a request to a controller and returns JSON, as a compact exploration of application-level message routing.",
+    "motivation": "Explore direct communication and structured request dispatch outside the usual browser request path.",
+    "technologies": [
+      "PHP",
+      "TCP",
+      "JSON"
+    ],
+    "platforms": [
+      "Command line",
+      "PHP library"
+    ],
+    "status": "Older",
+    "features": [
+      "TCP socket client and server",
+      "JSON message format",
+      "Controller-oriented routing"
+    ],
+    "highlights": [
+      "The documented server class handles socket and client connections",
+      "Historical experiment predates newer structured-data and broker prototypes"
+    ],
+    "architecture": "A PHP socket server accepts JSON requests while a companion socket client encodes and sends them.",
+    "related": [
+      "mesh-json-network",
+      "sse-chat-example",
+      "p2p-chat"
+    ],
+    "screenshot": null,
+    "artwork": null,
+    "demo": null,
+    "evidence": [
+      "https://github.com/lcherone/PHP-TCP-Socket-Client-Server",
+      "https://github.com/lcherone/PHP-TCP-Socket-Client-Server/blob/master/README.md",
+      "https://github.com/lcherone/PHP-TCP-Socket-Client-Server/blob/master/lib/socketServer.class.php"
+    ],
+    "createdAt": "2014-04-28T22:53:59Z",
+    "pushedAt": "2014-04-28T23:49:24Z",
+    "latestRelease": null,
+    "selection": "lab",
+    "language": null,
+    "branding": "Repository identity",
+    "screenshotSources": [],
+    "technicalComplexity": "Focused",
+    "originality": "Early network-protocol exploration",
+    "visualPotential": "Limited",
+    "demonstration": "Read the documented local socket example for this historical networking experiment.",
+    "editorialAssessment": {
+      "originality": 2,
+      "technicalCraft": 1,
+      "practicalUsefulness": 1,
+      "visualPotential": 1,
+      "creativity": 2,
+      "engineeringComplexity": 1,
+      "recurringInterest": 3,
+      "capabilityDiversity": 3
+    }
+  }
+]
