@@ -92,7 +92,7 @@ jobs:
 
   deploy:
     needs: build
-    if: needs.build.outputs.pages_enabled == 'true'
+    if: always() && needs.build.result == 'success' && needs.build.outputs.pages_enabled == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
