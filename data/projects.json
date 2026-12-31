@@ -47,9 +47,28 @@
       "https://github.com/lcherone/BluePrint/blob/main/docs/assets/demos/fieldnote-tour.gif"
     ],
     "createdAt": "2026-12-28T13:50:23Z",
-    "pushedAt": "2026-12-30T10:32:49Z",
+    "pushedAt": "2026-12-30T17:11:47Z",
     "stars": 0,
-    "latestRelease": null,
+    "latestRelease": {
+      "tag": "v0.5.10",
+      "name": "Blueprint 0.5.10",
+      "url": "https://github.com/lcherone/BluePrint/releases/tag/v0.5.10",
+      "publishedAt": "2026-12-30T14:10:10Z",
+      "assets": [
+        {
+          "name": "Blueprint-0.5.10-arm64.dmg",
+          "url": "https://github.com/lcherone/BluePrint/releases/download/v0.5.10/Blueprint-0.5.10-arm64.dmg"
+        },
+        {
+          "name": "Blueprint-0.5.10-x86_64.dmg",
+          "url": "https://github.com/lcherone/BluePrint/releases/download/v0.5.10/Blueprint-0.5.10-x86_64.dmg"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/lcherone/BluePrint/releases/download/v0.5.10/SHA256SUMS.txt"
+        }
+      ]
+    },
     "selection": "featured",
     "language": "Swift",
     "branding": "Existing Blueprint identity and Fieldnote demonstration with portfolio LC framing",
